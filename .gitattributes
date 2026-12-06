@@ -1,0 +1,6 @@
+# Unified diffs use a single space for empty context lines.
+patches/*.patch whitespace=-blank-at-eol
+licenses/libvpx-BSD.txt whitespace=-blank-at-eof
+# UART evidence retains device line endings and is checked against archived digests.
+results/evidence/**/*.log -text whitespace=cr-at-eol
+results/evidence/**/*.txt -text whitespace=cr-at-eol

@@ -1,0 +1,137 @@
+SPDX-License-Identifier: MIT
+
+--- a/components/h264_dec/src/cabac.c
++++ b/components/h264_dec/src/cabac.c
+@@ -216,7 +216,72 @@
+     return h264_cabac_decision(c, kCbfBase[cat] + inc);
+ }
+ 
++/* A residual block stays inside the current RBSP chunk. Keep the arithmetic
++ * state and the prefetched input bits in registers for its entire bin loop.
++ * offset holds the arithmetic offset above bit 15 and pending bits below it. */
++typedef struct {
++    uint32_t range, offset, next_byte;
++    unsigned remaining;
++    const uint8_t *buf;
++    uint32_t limit;
++} residual_reader_t;
++
++static inline uint32_t residual_byte(residual_reader_t *r) {
++    const uint32_t i = r->next_byte++;
++    return i < r->limit ? r->buf[i] : 0;
++}
++
++static inline void residual_shift(residual_reader_t *r, unsigned n) {
++    // At most seven bits per bin, so a single byte covers any shortfall.
++    if (r->remaining < n) {
++        r->offset |= residual_byte(r) << (8 - r->remaining);
++        r->remaining += 8;
++    }
++    r->offset <<= n;
++    r->remaining -= n;
++}
++
++static inline int residual_decision(residual_reader_t *r, uint8_t *ctx) {
++    const unsigned state = *ctx >> 1;
++    const unsigned mps = *ctx & 1;
++    const unsigned lps = h264_cabac_range_lps[state][(r->range >> 6) & 3];
++    const unsigned mps_range = r->range - lps;
++    if (r->offset < (mps_range << 16)) {
++        *ctx = (h264_cabac_trans_mps[state] << 1) | mps;
++        r->range = mps_range;
++        if (mps_range < 256) {
++            r->range <<= 1;
++            residual_shift(r, 1);
++        }
++        return mps;
++    }
++    *ctx = (h264_cabac_trans_lps[state] << 1) | (mps ^ (state == 0));
++    const unsigned n = 1 + h264_clz8[lps];
++    r->range = lps << n;
++    r->offset -= mps_range << 16;
++    residual_shift(r, n);
++    return mps ^ 1;
++}
++
++static inline int residual_bypass(residual_reader_t *r) {
++    residual_shift(r, 1);
++    const uint32_t threshold = r->range << 16;
++    if (r->offset < threshold) return 0;
++    r->offset -= threshold;
++    return 1;
++}
++
+ int h264_cabac_residual(cabac_t *c, int cat, int max_coeff, int16_t *levels, uint8_t *positions) {
++    bits_t *b = c->bits;
++    residual_reader_t reader = {
++        .range = c->range, .offset = c->offset << 16,
++        .next_byte = b->pos >> 3, .buf = b->buf, .limit = b->len + BITS_PADDING,
++    };
++    if (b->pos & 7) {
++        reader.remaining = 8 - (b->pos & 7);
++        const uint32_t byte = residual_byte(&reader);
++        reader.offset |= (byte << (16 - reader.remaining)) & 0xffff;
++    }
+     const uint16_t sig = kSigBase[cat];
+     const uint16_t last_base = kLastBase[cat];
+     const uint16_t level_base = kLevelBase[cat];
+@@ -226,9 +291,9 @@
+ 
+     if (cat == 5) {
+         for (last = 0; last < 63; last++) {
+-            if (h264_cabac_decision(c, sig + h264_sig_coeff_offset_8x8[last])) {
++            if (residual_decision(&reader, c->state + (sig + h264_sig_coeff_offset_8x8[last]))) {
+                 index[count++] = (uint8_t)last;
+-                if (h264_cabac_decision(c, last_base + h264_last_coeff_offset_8x8[last])) {
++                if (residual_decision(&reader, c->state + (last_base + h264_last_coeff_offset_8x8[last]))) {
+                     last = max_coeff;
+                     break;
+                 }
+@@ -236,9 +301,9 @@
+         }
+     } else {
+         for (last = 0; last < max_coeff - 1; last++) {
+-            if (h264_cabac_decision(c, sig + last)) {
++            if (residual_decision(&reader, c->state + (sig + last))) {
+                 index[count++] = (uint8_t)last;
+-                if (h264_cabac_decision(c, last_base + last)) {
++                if (residual_decision(&reader, c->state + (last_base + last))) {
+                     last = max_coeff;
+                     break;
+                 }
+@@ -253,27 +318,30 @@
+     while (count) {
+         const int pos = index[--count];
+         int level;
+-        if (!h264_cabac_decision(c, level_base + kLevel1Ctx[node])) {
++        if (!residual_decision(&reader, c->state + (level_base + kLevel1Ctx[node]))) {
+             node = kLevelNext[0][node];
+             level = 1;
+         } else {
+             int abs = 2;
+             const int ctx = level_base + kLevelGt1Ctx[node];
+             node = kLevelNext[1][node];
+-            while (abs < 15 && h264_cabac_decision(c, ctx)) abs++;
++            while (abs < 15 && residual_decision(&reader, c->state + (ctx))) abs++;
+             if (abs >= 15) {
+                 int k = 0;
+-                while (h264_cabac_bypass(c) && k < 23) k++;
++                while (residual_bypass(&reader) && k < 23) k++;
+                 abs = 1;
+-                while (k--) abs += abs + h264_cabac_bypass(c);
++                while (k--) abs += abs + residual_bypass(&reader);
+                 abs += 14;
+             }
+             level = abs;
+         }
+-        if (h264_cabac_bypass(c)) level = -level;
++        if (residual_bypass(&reader)) level = -level;
+         levels[out] = (int16_t)level;
+         positions[out] = (uint8_t)pos;
+         out++;
+     }
++    b->pos = reader.next_byte * 8 - reader.remaining;
++    c->range = reader.range;
++    c->offset = reader.offset >> 16;
+     return total;
+ }

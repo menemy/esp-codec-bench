@@ -1,0 +1,10 @@
+SPDX-License-Identifier: Apache-2.0
+
+--- a/sdkconfig.defaults
++++ b/sdkconfig.defaults
+@@ -13,3 +13,3 @@
+-CONFIG_ESP_H264_DECODER_IRAM=n
++CONFIG_ESP_H264_DECODER_IRAM=y
+ CONFIG_ESP_H264_DUAL_TASK=n
+-CONFIG_ESP_H264_S31_USE_ASM=n
++CONFIG_ESP_H264_S31_USE_ASM=y

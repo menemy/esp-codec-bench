@@ -1,0 +1,112 @@
+SPDX-License-Identifier: MIT AND LGPL-2.1-or-later
+
+--- a/components/h264_dec/src/transform.c
++++ b/components/h264_dec/src/transform.c
+@@ -5,6 +5,7 @@
+ 
+ #include "h264_internal.h"
+ 
++#ifndef H264_DEC_PIE
+ void h264_idct4x4_add(uint8_t *dst, ptrdiff_t stride, int16_t *block) {
+     int tmp[16];
+     for (int i = 0; i < 4; i++) {
+@@ -29,6 +30,8 @@
+         dst[3 * stride + j] = clip_u8(dst[3 * stride + j] + ((e - h + 32) >> 6));
+     }
+ }
++
++#endif
+ 
+ static void idct8_pass(int32_t *d, int step) {
+     const int32_t a0 = d[0] + d[4 * step];
+--- a/components/h264_dec/src/kernels_p4.S
++++ b/components/h264_dec/src/kernels_p4.S
+@@ -335,3 +335,5 @@
+     addi sp, sp, 4
+     ret
+     .size h264_k_weight_bi_u8, .-h264_k_weight_bi_u8
++
++#include "idct4_p4.inc"
+--- /dev/null
++++ b/components/h264_dec/src/idct4_p4.inc
+@@ -0,0 +1,80 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later
++ * Source: menemy/ffmpeg-esp at 55567836, patches/0003-h264-riscv-pie.patch
++ * (esp-idf/riscv_pie/transform.S). Modified for this benchmark on 2026-11-28.
++ * Adapted for Kawakami h264_dec's row-major coefficients and 32-bit
++ * intermediates. Coefficients remain read-only.
++ */
++    .balign 4
++    .global h264_idct4x4_add
++    .type h264_idct4x4_add, @function
++h264_idct4x4_add:
++    esp.vldext.s16.ip q0, q1, a2, 16
++    esp.vldext.s16.ip q2, q3, a2, 0
++    /* Adding 32 to DC in a 32-bit lane supplies the final rounding bias. */
++    esp.movi.32.a q0, a3, 0
++    addi a3, a3, 32
++    esp.movi.32.q q0, a3, 0
++    li a3, 1
++    esp.movx.w.sar a3
++
++    .macro kawakami_transpose4
++    esp.vunzip.32 q0, q1
++    esp.vunzip.32 q2, q3
++    esp.vunzip.32 q0, q2
++    esp.vunzip.32 q1, q3
++    .endm
++    .macro kawakami_butterfly4
++    esp.vadd.s32 q4, q0, q2
++    esp.vsub.s32 q5, q0, q2
++    esp.vsr.s32 q6, q1
++    esp.vsub.s32 q6, q6, q3
++    esp.vsr.s32 q7, q3
++    esp.vadd.s32 q7, q7, q1
++    esp.vadd.s32 q0, q4, q7
++    esp.vadd.s32 q1, q5, q6
++    esp.vsub.s32 q2, q5, q6
++    esp.vsub.s32 q3, q4, q7
++    .endm
++    kawakami_transpose4
++    kawakami_butterfly4
++    kawakami_transpose4
++    kawakami_butterfly4
++    li a3, 6
++    esp.movx.w.sar a3
++    .irp reg,q0,q1,q2,q3
++    esp.vsr.s32 \reg, \reg
++    .endr
++    esp.vunzip.16 q0, q1
++    esp.vunzip.16 q2, q3
++
++    /* All row starts and 4x4 block offsets are multiples of four. */
++    mv t1, a0
++    .irp lane,0,1,2,3
++    lw a3, 0(t1)
++    esp.movi.32.q q4, a3, \lane
++    add t1, t1, a1
++    .endr
++    esp.zero.q q5
++    esp.vzip.8 q4, q5
++    esp.vadd.s16 q0, q0, q4
++    esp.vadd.s16 q2, q2, q5
++    esp.zero.q q6
++    li a3, 0x00ff00ff
++    .irp lane,0,1,2,3
++    esp.movi.32.q q7, a3, \lane
++    .endr
++    esp.vmax.s16 q0, q0, q6
++    esp.vmax.s16 q2, q2, q6
++    esp.vmin.s16 q0, q0, q7
++    esp.vmin.s16 q2, q2, q7
++    esp.vunzip.8 q0, q2
++    .irp lane,0,1,2,3
++    esp.movi.32.a q0, a3, \lane
++    sw a3, 0(a0)
++    add a0, a0, a1
++    .endr
++    /* Other Kawakami h264_dec kernels enter with SAR zero for unaligned MC loads. */
++    li a3, 0
++    esp.movx.w.sar a3
++    ret
++    .size h264_idct4x4_add, .-h264_idct4x4_add

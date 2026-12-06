@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: Apache-2.0
+if(NOT CONFIG_H264_BENCH_KAWAKAMI)
+    idf_component_register()
+    return()
+endif()
+
+# The upstream MIT license and headers stay in the pinned source archive.
+include(FetchContent)
+set(kawakami_commit ff39716a38d238397ec997e4a3437f5976a9f10c)
+set(kawakami_archive "https://codeload.github.com/Hiroki-Kawakami/Tab5-Media-Player/tar.gz/${kawakami_commit}")
+if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/upstream.tar.gz")
+    set(kawakami_archive "${CMAKE_CURRENT_LIST_DIR}/upstream.tar.gz")
+endif()
+FetchContent_Declare(kawakami_upstream URL "${kawakami_archive}"
+    URL_HASH SHA256=a44899fd972d519ef86588f98f6a4134c3bed7ac39e2f7d865a9f457edd1274f
+    SOURCE_SUBDIR unused)
+FetchContent_MakeAvailable(kawakami_upstream)
+set(shared "${kawakami_upstream_SOURCE_DIR}/components/vdec_common")
+set(codec "${kawakami_upstream_SOURCE_DIR}/components/h264_dec")
+file(GLOB codec_sources "${codec}/src/*.c")
+if(IDF_TARGET STREQUAL "esp32p4")
+    set(portable_dir "${CMAKE_CURRENT_BINARY_DIR}/portable-vertical")
+    file(MAKE_DIRECTORY "${portable_dir}")
+    foreach(kernel IN ITEMS kernels_c.c kernels_p4.S)
+        configure_file("${codec}/src/${kernel}" "${portable_dir}/${kernel}" COPYONLY)
+    endforeach()
+    set(vertical_patch "${CMAKE_CURRENT_LIST_DIR}/portable-vertical.patch")
+    set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${vertical_patch}")
+    execute_process(COMMAND patch -p1 -i "${vertical_patch}" WORKING_DIRECTORY "${portable_dir}"
+                    COMMAND_ERROR_IS_FATAL ANY)
+    list(REMOVE_ITEM codec_sources "${codec}/src/kernels_c.c")
+    list(APPEND codec_sources "${portable_dir}/kernels_c.c" "${portable_dir}/kernels_p4.S" "${shared}/src/kernels_p4.S" platform.c)
+else()
+    list(APPEND codec_sources platform_scalar.c)
+endif()
+idf_component_register(SRCS ${codec_sources} "${shared}/src/kernels_c.c"
+    INCLUDE_DIRS "." "${codec}/include" "${shared}/include" PRIV_REQUIRES heap esp_hw_support)
+if(IDF_TARGET STREQUAL "esp32p4")
+    target_include_directories(${COMPONENT_LIB} PRIVATE "${codec}/src")
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE H264_DEC_PIE VDEC_PIE)
+endif()
+target_compile_definitions(${COMPONENT_LIB} PUBLIC KAWAKAMI_REVISION="${kawakami_commit}")
+target_compile_options(${COMPONENT_LIB} PRIVATE -O2)

@@ -1,0 +1,376 @@
+SPDX-License-Identifier: MIT AND LGPL-2.1-or-later
+
+--- a/components/h264_dec/src/cabac.c
++++ b/components/h264_dec/src/cabac.c
+@@ -216,7 +216,72 @@
+     return h264_cabac_decision(c, kCbfBase[cat] + inc);
+ }
+ 
++/* A residual block stays inside the current RBSP chunk. Keep the arithmetic
++ * state and the prefetched input bits in registers for its entire bin loop.
++ * offset holds the arithmetic offset above bit 15 and pending bits below it. */
++typedef struct {
++    uint32_t range, offset, next_byte;
++    unsigned remaining;
++    const uint8_t *buf;
++    uint32_t limit;
++} residual_reader_t;
++
++static inline uint32_t residual_byte(residual_reader_t *r) {
++    const uint32_t i = r->next_byte++;
++    return i < r->limit ? r->buf[i] : 0;
++}
++
++static inline void residual_shift(residual_reader_t *r, unsigned n) {
++    // At most seven bits per bin, so a single byte covers any shortfall.
++    if (r->remaining < n) {
++        r->offset |= residual_byte(r) << (8 - r->remaining);
++        r->remaining += 8;
++    }
++    r->offset <<= n;
++    r->remaining -= n;
++}
++
++static inline int residual_decision(residual_reader_t *r, uint8_t *ctx) {
++    const unsigned state = *ctx >> 1;
++    const unsigned mps = *ctx & 1;
++    const unsigned lps = h264_cabac_range_lps[state][(r->range >> 6) & 3];
++    const unsigned mps_range = r->range - lps;
++    if (r->offset < (mps_range << 16)) {
++        *ctx = (h264_cabac_trans_mps[state] << 1) | mps;
++        r->range = mps_range;
++        if (mps_range < 256) {
++            r->range <<= 1;
++            residual_shift(r, 1);
++        }
++        return mps;
++    }
++    *ctx = (h264_cabac_trans_lps[state] << 1) | (mps ^ (state == 0));
++    const unsigned n = 1 + h264_clz8[lps];
++    r->range = lps << n;
++    r->offset -= mps_range << 16;
++    residual_shift(r, n);
++    return mps ^ 1;
++}
++
++static inline int residual_bypass(residual_reader_t *r) {
++    residual_shift(r, 1);
++    const uint32_t threshold = r->range << 16;
++    if (r->offset < threshold) return 0;
++    r->offset -= threshold;
++    return 1;
++}
++
+ int h264_cabac_residual(cabac_t *c, int cat, int max_coeff, int16_t *levels, uint8_t *positions) {
++    bits_t *b = c->bits;
++    residual_reader_t reader = {
++        .range = c->range, .offset = c->offset << 16,
++        .next_byte = b->pos >> 3, .buf = b->buf, .limit = b->len + BITS_PADDING,
++    };
++    if (b->pos & 7) {
++        reader.remaining = 8 - (b->pos & 7);
++        const uint32_t byte = residual_byte(&reader);
++        reader.offset |= (byte << (16 - reader.remaining)) & 0xffff;
++    }
+     const uint16_t sig = kSigBase[cat];
+     const uint16_t last_base = kLastBase[cat];
+     const uint16_t level_base = kLevelBase[cat];
+@@ -226,9 +291,9 @@
+ 
+     if (cat == 5) {
+         for (last = 0; last < 63; last++) {
+-            if (h264_cabac_decision(c, sig + h264_sig_coeff_offset_8x8[last])) {
++            if (residual_decision(&reader, c->state + (sig + h264_sig_coeff_offset_8x8[last]))) {
+                 index[count++] = (uint8_t)last;
+-                if (h264_cabac_decision(c, last_base + h264_last_coeff_offset_8x8[last])) {
++                if (residual_decision(&reader, c->state + (last_base + h264_last_coeff_offset_8x8[last]))) {
+                     last = max_coeff;
+                     break;
+                 }
+@@ -236,9 +301,9 @@
+         }
+     } else {
+         for (last = 0; last < max_coeff - 1; last++) {
+-            if (h264_cabac_decision(c, sig + last)) {
++            if (residual_decision(&reader, c->state + (sig + last))) {
+                 index[count++] = (uint8_t)last;
+-                if (h264_cabac_decision(c, last_base + last)) {
++                if (residual_decision(&reader, c->state + (last_base + last))) {
+                     last = max_coeff;
+                     break;
+                 }
+@@ -253,27 +318,30 @@
+     while (count) {
+         const int pos = index[--count];
+         int level;
+-        if (!h264_cabac_decision(c, level_base + kLevel1Ctx[node])) {
++        if (!residual_decision(&reader, c->state + (level_base + kLevel1Ctx[node]))) {
+             node = kLevelNext[0][node];
+             level = 1;
+         } else {
+             int abs = 2;
+             const int ctx = level_base + kLevelGt1Ctx[node];
+             node = kLevelNext[1][node];
+-            while (abs < 15 && h264_cabac_decision(c, ctx)) abs++;
++            while (abs < 15 && residual_decision(&reader, c->state + (ctx))) abs++;
+             if (abs >= 15) {
+                 int k = 0;
+-                while (h264_cabac_bypass(c) && k < 23) k++;
++                while (residual_bypass(&reader) && k < 23) k++;
+                 abs = 1;
+-                while (k--) abs += abs + h264_cabac_bypass(c);
++                while (k--) abs += abs + residual_bypass(&reader);
+                 abs += 14;
+             }
+             level = abs;
+         }
+-        if (h264_cabac_bypass(c)) level = -level;
++        if (residual_bypass(&reader)) level = -level;
+         levels[out] = (int16_t)level;
+         positions[out] = (uint8_t)pos;
+         out++;
+     }
++    b->pos = reader.next_byte * 8 - reader.remaining;
++    c->range = reader.range;
++    c->offset = reader.offset >> 16;
+     return total;
+ }
+--- a/components/h264_dec/src/transform.c
++++ b/components/h264_dec/src/transform.c
+@@ -5,6 +5,7 @@
+ 
+ #include "h264_internal.h"
+ 
++#ifndef H264_DEC_PIE
+ void h264_idct4x4_add(uint8_t *dst, ptrdiff_t stride, int16_t *block) {
+     int tmp[16];
+     for (int i = 0; i < 4; i++) {
+@@ -29,6 +30,8 @@
+         dst[3 * stride + j] = clip_u8(dst[3 * stride + j] + ((e - h + 32) >> 6));
+     }
+ }
++
++#endif
+ 
+ static void idct8_pass(int32_t *d, int step) {
+     const int32_t a0 = d[0] + d[4 * step];
+--- a/components/h264_dec/src/kernels_p4.S
++++ b/components/h264_dec/src/kernels_p4.S
+@@ -335,3 +335,5 @@
+     addi sp, sp, 4
+     ret
+     .size h264_k_weight_bi_u8, .-h264_k_weight_bi_u8
++
++#include "idct4_p4.inc"
+--- /dev/null
++++ b/components/h264_dec/src/idct4_p4.inc
+@@ -0,0 +1,80 @@
++/* SPDX-License-Identifier: LGPL-2.1-or-later
++ * Source: menemy/ffmpeg-esp at 55567836, patches/0003-h264-riscv-pie.patch
++ * (esp-idf/riscv_pie/transform.S). Modified for this benchmark on 2026-11-29.
++ * Adapted for Kawakami h264_dec's row-major coefficients and 32-bit
++ * intermediates. Coefficients remain read-only.
++ */
++    .balign 4
++    .global h264_idct4x4_add
++    .type h264_idct4x4_add, @function
++h264_idct4x4_add:
++    esp.vldext.s16.ip q0, q1, a2, 16
++    esp.vldext.s16.ip q2, q3, a2, 0
++    /* Adding 32 to DC in a 32-bit lane supplies the final rounding bias. */
++    esp.movi.32.a q0, a3, 0
++    addi a3, a3, 32
++    esp.movi.32.q q0, a3, 0
++    li a3, 1
++    esp.movx.w.sar a3
++
++    .macro kawakami_transpose4
++    esp.vunzip.32 q0, q1
++    esp.vunzip.32 q2, q3
++    esp.vunzip.32 q0, q2
++    esp.vunzip.32 q1, q3
++    .endm
++    .macro kawakami_butterfly4
++    esp.vadd.s32 q4, q0, q2
++    esp.vsub.s32 q5, q0, q2
++    esp.vsr.s32 q6, q1
++    esp.vsub.s32 q6, q6, q3
++    esp.vsr.s32 q7, q3
++    esp.vadd.s32 q7, q7, q1
++    esp.vadd.s32 q0, q4, q7
++    esp.vadd.s32 q1, q5, q6
++    esp.vsub.s32 q2, q5, q6
++    esp.vsub.s32 q3, q4, q7
++    .endm
++    kawakami_transpose4
++    kawakami_butterfly4
++    kawakami_transpose4
++    kawakami_butterfly4
++    li a3, 6
++    esp.movx.w.sar a3
++    .irp reg,q0,q1,q2,q3
++    esp.vsr.s32 \reg, \reg
++    .endr
++    esp.vunzip.16 q0, q1
++    esp.vunzip.16 q2, q3
++
++    /* All row starts and 4x4 block offsets are multiples of four. */
++    mv t1, a0
++    .irp lane,0,1,2,3
++    lw a3, 0(t1)
++    esp.movi.32.q q4, a3, \lane
++    add t1, t1, a1
++    .endr
++    esp.zero.q q5
++    esp.vzip.8 q4, q5
++    esp.vadd.s16 q0, q0, q4
++    esp.vadd.s16 q2, q2, q5
++    esp.zero.q q6
++    li a3, 0x00ff00ff
++    .irp lane,0,1,2,3
++    esp.movi.32.q q7, a3, \lane
++    .endr
++    esp.vmax.s16 q0, q0, q6
++    esp.vmax.s16 q2, q2, q6
++    esp.vmin.s16 q0, q0, q7
++    esp.vmin.s16 q2, q2, q7
++    esp.vunzip.8 q0, q2
++    .irp lane,0,1,2,3
++    esp.movi.32.a q0, a3, \lane
++    sw a3, 0(a0)
++    add a0, a0, a1
++    .endr
++    /* Other Kawakami h264_dec kernels enter with SAR zero for unaligned MC loads. */
++    li a3, 0
++    esp.movx.w.sar a3
++    ret
++    .size h264_idct4x4_add, .-h264_idct4x4_add
+--- a/components/h264_dec/src/cabac.c
++++ b/components/h264_dec/src/cabac.c
+@@ -30,23 +30,47 @@
+ }
+ 
+ int h264_cabac_decision(cabac_t *c, int ctx) {
+-    uint8_t *state = &c->state[ctx];
+-    const int s = *state >> 1;
+-    const int mps = *state & 1;
+-    const uint32_t lps = h264_cabac_range_lps[s][(c->range >> 6) & 3];
+-    c->range -= lps;
+-    int bin;
+-    if (c->offset >= c->range) {
+-        bin = !mps;
+-        c->offset -= c->range;
+-        c->range = lps;
+-        *state = (uint8_t)((h264_cabac_trans_lps[s] << 1) | (s == 0 ? !mps : mps));
+-    } else {
+-        bin = mps;
+-        *state = (uint8_t)((h264_cabac_trans_mps[s] << 1) | mps);
+-    }
+-    renorm(c);
+-    return bin;
++    const unsigned packed = c->state[ctx];
++    const unsigned state = packed >> 1;
++    const unsigned mps = packed & 1;
++    const unsigned lps = h264_cabac_range_lps[state][(c->range >> 6) & 3];
++    const unsigned mps_range = c->range - lps;
++    if (c->offset < mps_range) {
++        c->state[ctx] = (h264_cabac_trans_mps[state] << 1) | mps;
++        // A normalized MPS interval needs at most one input bit.
++        if (mps_range < 256) {
++            c->range = mps_range << 1;
++            bits_t *b = c->bits;
++            c->offset <<= 1;
++            if ((b->pos >> 3) < b->len + BITS_PADDING)
++                c->offset |= bits_u1(b);
++            else
++                b->pos = (b->len + BITS_PADDING) * 8 + 1;
++        } else {
++            c->range = mps_range;
++        }
++        return mps;
++    }
++
++    const unsigned n = 1 + h264_clz8[lps];
++    bits_t *b = c->bits;
++    const unsigned pos = b->pos;
++    const unsigned end = pos + n - 1;
++    // The endpoints share a byte unless the requested bits cross a boundary.
++    const unsigned limit = b->len + BITS_PADDING;
++    unsigned suffix = 0;
++    if ((pos >> 3) < limit && (end >> 3) < limit) {
++        const unsigned pair = ((unsigned)b->buf[pos >> 3] << 8) | b->buf[end >> 3];
++        suffix = (pair >> (7 - (end & 7))) & ((1u << n) - 1);
++        b->pos = end + 1;
++    } else {
++        // Preserve the overrun indication consumed by the macroblock decoder.
++        b->pos = limit * 8 + 1;
++    }
++    c->state[ctx] = (h264_cabac_trans_lps[state] << 1) | (mps ^ (state == 0));
++    c->range = lps << n;
++    c->offset = ((c->offset - mps_range) << n) | suffix;
++    return mps ^ 1;
+ }
+ 
+ int h264_cabac_bypass(cabac_t *c) {
+--- a/components/h264_dec/src/macroblock.c
++++ b/components/h264_dec/src/macroblock.c
+@@ -35,6 +35,8 @@
+ static const uint8_t kTopRightInside[16] = {
+     0, 0, 1, 0, 0, 0, 1, 0, 1, 1, 1, 0, 1, 0, 1, 0,
+ };
++
++enum { BLOCK8_DC_ONLY = 2 };
+ 
+ typedef struct {
+     struct h264_dec *dec;
+@@ -366,10 +368,11 @@
+                     const int t = read_block8(dec, b, blk, sub, nc_luma(c, x4, y4), c->qp, ls8);
+                     if (t < 0) return false;
+                     m->nnz[y4 * 4 + x4] = (uint8_t)t;
+-                    any |= t;
++                    any += t;
+                 }
+             }
+-            c->blk_has[blk8] = any != 0;
++            /* A single coded coefficient can occur at any scan position. */
++            c->blk_has[blk8] = any == 1 && blk[0] != 0 ? BLOCK8_DC_ONLY : any != 0;
+         }
+     } else if (i16) {
+         memset(coef, 0, sizeof(int16_t) * 16 * 16);
+@@ -476,6 +479,17 @@
+     PROF_STOP(c->dec, H264_PROF_IDCT);
+ }
+ 
++static void add_block8(uint8_t *dst, ptrdiff_t stride, const int16_t *block, unsigned kind) {
++    if (kind != BLOCK8_DC_ONLY) {
++        h264_idct8x8_add(dst, stride, block);
++        return;
++    }
++    const int dc = (block[0] + 32) >> 6;
++    for (int y = 0; y < 8; y++, dst += stride) {
++        for (int x = 0; x < 8; x++) dst[x] = clip_u8(dst[x] + dc);
++    }
++}
++
+ static void add_luma(mbctx_t *c) {
+     PROF_START(c->dec);
+     const uint32_t ls = c->dec->luma_stride;
+@@ -483,7 +497,8 @@
+     if (c->cur->t8x8) {
+         for (int blk8 = 0; blk8 < 4; blk8++) {
+             if (!c->blk_has[blk8]) continue;
+-            h264_idct8x8_add(c->py + (blk8 >> 1) * 8 * ls + (blk8 & 1) * 8, ls, coef + blk8 * 64);
++            add_block8(c->py + (blk8 >> 1) * 8 * ls + (blk8 & 1) * 8, ls,
++                       coef + blk8 * 64, c->blk_has[blk8]);
+         }
+         PROF_STOP(c->dec, H264_PROF_IDCT);
+         return;
+@@ -691,7 +706,7 @@
+             }
+             if (c->blk_has[blk8]) {
+                 PROF_START(dec);
+-                h264_idct8x8_add(dst, ls, coef + blk8 * 64);
++                add_block8(dst, ls, coef + blk8 * 64, c->blk_has[blk8]);
+                 PROF_STOP(dec, H264_PROF_IDCT);
+             }
+         }

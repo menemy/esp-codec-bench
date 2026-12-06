@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+menu "Video benchmark"
+choice H264_BENCH_BACKEND
+    prompt "Decoder"
+    default H264_BENCH_NEWJPEG if IDF_TARGET_ESP32C3
+    default H264_BENCH_ESP
+config H264_BENCH_ESP
+    bool "esp_h264 software Baseline decoder"
+    depends on !IDF_TARGET_ESP32C3
+config H264_BENCH_KAWAKAMI
+    bool "Kawakami h264_dec"
+    depends on !IDF_TARGET_ESP32C3
+config H264_BENCH_NEWJPEG
+    bool "esp_new_jpeg MJPEG decoder"
+    depends on IDF_TARGET_ESP32C3
+config H264_BENCH_TJPGD
+    bool "TJpgDec MJPEG decoder"
+    depends on IDF_TARGET_ESP32C3
+endchoice
+config H264_BENCH_PRESENTER
+    bool "Measure paced LCD playback after verifying decoded frames"
+    depends on !IDF_TARGET_ESP32C3
+config H264_BENCH_PASSES
+    int "Timed passes"
+    range 1 20
+    default 20
+config H264_BENCH_BOARD
+    string "Board label"
+    default IDF_TARGET
+endmenu

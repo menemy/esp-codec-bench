@@ -1,0 +1,35 @@
+SPDX-License-Identifier: MIT
+
+--- a/kernels_c.c
++++ b/kernels_c.c
+@@ -26,4 +26,6 @@
+ }
+
++#endif
++
+ void h264_k_tap6v_s16(const int16_t *mid, uint8_t *dst, int rows, ptrdiff_t dst_stride) {
+     for (int r = 0; r < rows; r++, mid += 16, dst += dst_stride) {
+@@ -36,4 +38,5 @@
+ }
+
++#ifndef H264_DEC_PIE
+ void h264_k_weight_u8(uint8_t *dst, ptrdiff_t stride, int rows, int w, int round, int shift,
+                       int offset) {
+--- a/kernels_p4.S
++++ b/kernels_p4.S
+@@ -146,6 +146,7 @@
+     .size h264_k_tap6_s16, .-h264_k_tap6_s16
+
+     .balign 4
++#if 0  /* Use the portable vertical filter in PIE builds. */
+     .global h264_k_tap6v_s16
+     .type h264_k_tap6v_s16, @function
+ h264_k_tap6v_s16:
+@@ -250,6 +251,7 @@
+     addi sp, sp, 4
+     ret
+     .size h264_k_tap6v_s16, .-h264_k_tap6v_s16
++#endif
+
+     .balign 4
+     .global h264_k_weight_u8

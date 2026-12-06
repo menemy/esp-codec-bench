@@ -1,0 +1,11 @@
+/out/
+/firmware/build/
+/firmware/sdkconfig
+/firmware/managed_components/
+/firmware/dependencies.lock
+__pycache__/
+*.pyc
+*.elf
+*.bin
+*.h264
+*.mp4
