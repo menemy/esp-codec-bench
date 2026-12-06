@@ -1,0 +1,64 @@
+# capture 1 of 8: repeat-2, 248x248, arm A1 (SIMD motion compensation), boot 1
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=854 shown=851 dropped=49 audio_underruns=0 played_samples=960000 skipped=46 sharp_decoded=854 sharp_shown=851
+VP9AV DETAIL width=248 height=248 decoded=854 shown=851 decode_ms=66.19 convert_ms=4.88 draw_ms=51.84
+VP9AV J6_PANEL completed=851 min_av_ms=-3200 max_av_ms=0 boot_to_panel_us=1818520 play_to_panel_us=160512
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 2 of 8: repeat-2, 248x248, arm A1 (SIMD motion compensation), boot 2
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=854 shown=850 dropped=50 audio_underruns=0 played_samples=960000 skipped=46 sharp_decoded=854 sharp_shown=850
+VP9AV DETAIL width=248 height=248 decoded=854 shown=850 decode_ms=66.15 convert_ms=4.88 draw_ms=51.83
+VP9AV J6_PANEL completed=850 min_av_ms=-3200 max_av_ms=0 boot_to_panel_us=1818702 play_to_panel_us=160492
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 3 of 8: repeat-2, 248x248, arm B1 (SIMD motion compensation and loop filter), boot 1
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=849 shown=848 dropped=52 audio_underruns=0 played_samples=960000 skipped=51 sharp_decoded=849 sharp_shown=848
+VP9AV DETAIL width=248 height=248 decoded=849 shown=848 decode_ms=66.61 convert_ms=4.87 draw_ms=51.81
+VP9AV J6_PANEL completed=848 min_av_ms=-3550 max_av_ms=0 boot_to_panel_us=1812484 play_to_panel_us=161462
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 4 of 8: repeat-2, 248x248, arm B1 (SIMD motion compensation and loop filter), boot 2
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=852 shown=850 dropped=50 audio_underruns=0 played_samples=960000 skipped=48 sharp_decoded=852 sharp_shown=850
+VP9AV DETAIL width=248 height=248 decoded=852 shown=850 decode_ms=66.31 convert_ms=4.87 draw_ms=51.84
+VP9AV J6_PANEL completed=850 min_av_ms=-3313 max_av_ms=0 boot_to_panel_us=1812478 play_to_panel_us=161454
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 5 of 8: repeat-2, 248x248, arm B2 (SIMD motion compensation and loop filter), boot 1
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=851 shown=849 dropped=51 audio_underruns=0 played_samples=960000 skipped=49 sharp_decoded=851 sharp_shown=849
+VP9AV DETAIL width=248 height=248 decoded=851 shown=849 decode_ms=66.42 convert_ms=4.87 draw_ms=51.82
+VP9AV J6_PANEL completed=849 min_av_ms=-3400 max_av_ms=0 boot_to_panel_us=1812484 play_to_panel_us=161463
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 6 of 8: repeat-2, 248x248, arm B2 (SIMD motion compensation and loop filter), boot 2
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=851 shown=850 dropped=50 audio_underruns=0 played_samples=960000 skipped=49 sharp_decoded=851 sharp_shown=850
+VP9AV DETAIL width=248 height=248 decoded=851 shown=850 decode_ms=66.47 convert_ms=4.87 draw_ms=51.82
+VP9AV J6_PANEL completed=850 min_av_ms=-3436 max_av_ms=0 boot_to_panel_us=1812485 play_to_panel_us=161461
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 7 of 8: repeat-2, 248x248, arm A2 (SIMD motion compensation), boot 1
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=855 shown=853 dropped=47 audio_underruns=0 played_samples=960000 skipped=45 sharp_decoded=855 sharp_shown=853
+VP9AV DETAIL width=248 height=248 decoded=855 shown=853 decode_ms=66.04 convert_ms=4.88 draw_ms=51.83
+VP9AV J6_PANEL completed=853 min_av_ms=-3113 max_av_ms=0 boot_to_panel_us=1818499 play_to_panel_us=160489
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE
+# capture 8 of 8: repeat-2, 248x248, arm A2 (SIMD motion compensation), boot 2
+VP9AV screen=466x466 viewport=center_square detail=248x248 fixed=1 source_fps=15
+VP9AV END decoded=855 shown=852 dropped=48 audio_underruns=0 played_samples=960000 skipped=45 sharp_decoded=855 sharp_shown=852
+VP9AV DETAIL width=248 height=248 decoded=855 shown=852 decode_ms=66.08 convert_ms=4.88 draw_ms=51.83
+VP9AV J6_PANEL completed=852 min_av_ms=-3133 max_av_ms=0 boot_to_panel_us=1818508 play_to_panel_us=160499
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=465ecf05 expected_i420=c6a8de41 expected_panel=465ecf05
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=3bbe64a9 expected_i420=d6afc9d3 expected_panel=3bbe64a9
+VP9AV J6_DONE

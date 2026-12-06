@@ -1,0 +1,60 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42010ef9
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1424
+load:0x403c8700,len:0xd54
+load:0x403cb700,len:0x2f00
+entry 0x403c88f4
+I (25) boot: chip revision: v0.2
+I (536) cpu_start: Pro cpu start user code
+I (537) app_init: App version:      1
+I (537) app_init: ELF file SHA256:  c4f3fde91...
+I (537) app_init: ESP-IDF:          v6.1.1
+SHOWN begin sha=f744f4fa2083eb7aa1750402c5808bac4c248ece4096517b4907293daa593576 frames=16 src=234x234 panel=466x466 decoder=libvpx-vp9 threads=2 decode_core=0 worker_core=1 display_core=1
+SHOWN clock requested_hz=80000000 apb_hz=80000000 divider=1 effective_hz=80000000 mode=0 quad=1 bpp=16
+SHOWN pipe arm=0 check=1 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=0 check=1 frames=16 shown=0 dropped=0 yuv_checked=16 rgb_checked=0 bytes=0 transfers=0 wall_us=843341 decode_us=769623 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pipe arm=1 check=1 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=1 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=1773121 decode_us=798629 scale_us=168560 csc_us=430754 lcd_submit_us=209349 lcd_wait_us=350496 copy_us=59679 slot_wait_us=774391
+SHOWN pipe arm=2 check=1 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=2 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=1883396 decode_us=798893 scale_us=428766 csc_us=377759 lcd_submit_us=284536 lcd_wait_us=207318 copy_us=59668 slot_wait_us=877354
+SHOWN pipe arm=3 check=1 bounce_us=123055 wake_us=10676 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=3 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2021102 decode_us=797588 scale_us=345417 csc_us=726142 lcd_submit_us=97985 lcd_wait_us=198528 copy_us=59726 slot_wait_us=1006449
+SHOWN pipe arm=4 check=1 bounce_us=123016 wake_us=10736 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=4 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2127702 decode_us=790169 scale_us=523563 csc_us=684806 lcd_submit_us=97998 lcd_wait_us=198574 copy_us=59690 slot_wait_us=1114781
+SHOWN pipe arm=5 check=1 bounce_us=180202 wake_us=502511 overlap_us=160905 overlap_pairs=15
+SHOWN pass arm=5 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=1834429 decode_us=831275 scale_us=547626 csc_us=926075 lcd_submit_us=119471 lcd_wait_us=690694 copy_us=75541 slot_wait_us=737587
+SHOWN pipe arm=6 check=1 bounce_us=182396 wake_us=502759 overlap_us=160799 overlap_pairs=15
+SHOWN pass arm=6 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=1948241 decode_us=832625 scale_us=717928 csc_us=915836 lcd_submit_us=119741 lcd_wait_us=690859 copy_us=75546 slot_wait_us=843346
+SHOWN pipe arm=0 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=774382 decode_us=773464 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pipe arm=1 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1495519 decode_us=800919 scale_us=428253 csc_us=371078 lcd_submit_us=186902 lcd_wait_us=286794 copy_us=60075 slot_wait_us=589442
+SHOWN pipe arm=3 check=0 bounce_us=123017 wake_us=10687 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=3 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1721822 decode_us=798042 scale_us=329132 csc_us=734618 lcd_submit_us=97988 lcd_wait_us=198540 copy_us=60098 slot_wait_us=804508
+SHOWN pipe arm=5 check=0 bounce_us=195665 wake_us=513779 overlap_us=148463 overlap_pairs=15
+SHOWN pass arm=5 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1585027 decode_us=845186 scale_us=496888 csc_us=765939 lcd_submit_us=121118 lcd_wait_us=702094 copy_us=84115 slot_wait_us=583951
+SHOWN pipe arm=2 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1597700 decode_us=802487 scale_us=509884 csc_us=418033 lcd_submit_us=234015 lcd_wait_us=224476 copy_us=60085 slot_wait_us=682850
+SHOWN pipe arm=4 check=0 bounce_us=123051 wake_us=10669 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=4 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1825800 decode_us=794042 scale_us=379186 csc_us=768059 lcd_submit_us=97982 lcd_wait_us=198555 copy_us=60110 slot_wait_us=905395
+SHOWN pipe arm=6 check=0 bounce_us=196071 wake_us=512562 overlap_us=148543 overlap_pairs=15
+SHOWN pass arm=6 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1697608 decode_us=845116 scale_us=659406 csc_us=737450 lcd_submit_us=122217 lcd_wait_us=700881 copy_us=84070 slot_wait_us=689467
+SHOWN pipe arm=6 check=0 bounce_us=195888 wake_us=511448 overlap_us=148519 overlap_pairs=15
+SHOWN pass arm=6 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1696055 decode_us=842136 scale_us=619572 csc_us=743446 lcd_submit_us=121922 lcd_wait_us=699720 copy_us=84100 slot_wait_us=690788
+SHOWN pipe arm=4 check=0 bounce_us=123024 wake_us=10687 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=4 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1827479 decode_us=792649 scale_us=544037 csc_us=649998 lcd_submit_us=97997 lcd_wait_us=198550 copy_us=60102 slot_wait_us=908450
+SHOWN pipe arm=2 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1601488 decode_us=801519 scale_us=525281 csc_us=336415 lcd_submit_us=291658 lcd_wait_us=235005 copy_us=60080 slot_wait_us=687669
+SHOWN pipe arm=5 check=0 bounce_us=196416 wake_us=512577 overlap_us=148535 overlap_pairs=15
+SHOWN pass arm=5 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1586158 decode_us=849277 scale_us=348802 csc_us=886347 lcd_submit_us=121901 lcd_wait_us=700884 copy_us=84070 slot_wait_us=581050
+SHOWN pipe arm=3 check=0 bounce_us=123005 wake_us=10681 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=3 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1722272 decode_us=794850 scale_us=357352 csc_us=735833 lcd_submit_us=97993 lcd_wait_us=198540 copy_us=60110 slot_wait_us=808169
+SHOWN pipe arm=1 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1489252 decode_us=799409 scale_us=426650 csc_us=380589 lcd_submit_us=179941 lcd_wait_us=267710 copy_us=60095 slot_wait_us=584740
+SHOWN pipe arm=0 check=0 bounce_us=0 wake_us=0 overlap_us=0 overlap_pairs=0
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=774848 decode_us=773928 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN PASS

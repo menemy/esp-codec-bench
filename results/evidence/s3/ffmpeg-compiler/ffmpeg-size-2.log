@@ -1,0 +1,31 @@
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xb (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038d35e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1424
+load:0x403c8700,len:0xd54
+load:0x403cb700,len:0x2f00
+entry 0x403c88f4
+I (25) boot: chip revision: v0.2
+I (641) cpu_start: Pro cpu start user code
+I (641) app_init: App version:      1
+I (641) app_init: ELF file SHA256:  6f00d6694...
+I (641) app_init: ESP-IDF:          v6.1.1
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264BENCH,1,begin,board=triviapod,idf=v6.1.1,backend=ffmpeg,clips=1
+H264LCD,1,run=1,total=1
+H264BENCH,1,clip,board=triviapod,target=esp32s3,clip=high_320x192_15,sha256=235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,backend=ffmpeg,version=9.1,tuning=malloc+small-Os+pin0,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=320,height=192,source=testsrc2,stage=common,input_fps=15,actual_bps=427972,level_idc=13,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=118784,heap_largest_low=7680,heap_largest_after=118784,psram_largest_before=8257536,psram_largest_low=7340032,psram_largest_after=8257536,fps=29.958,mean_ms=32.849,min_ms=28.274,median_ms=30.925,p95_ms=55.696,max_ms=61.631,cold_idr_ms=61.652,warm_idr_ms=61.553,cpu0_pct=99.999,cpu1_pct=0.000,heap_before=170187,heap_min_before=138156,heap_after=170187,heap_min_after=11876,psram_before=8386192,psram_min_before=8385784,psram_after=8386192,psram_min_after=7424672
+H264LCD,1,run=1,total=1,draw=ok
+H264BENCH,1,summary,board=triviapod,clips=1,ok=1,unsupported=0,errors=0

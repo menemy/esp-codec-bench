@@ -1,0 +1,26 @@
+# capture 1 of 2: repeat-1
+S3CODEC begin codec=av1 sha=253542b811da8e6dc802b983bb44528917a4862094c56660e6c6703533eaf630 frames=24
+S3CODEC crc arm=0 checked=24 calls=572 hits=0
+S3CODEC crc arm=1 checked=24 calls=572 hits=568
+S3CODEC time arm=0 frames=24 us=5008417
+S3CODEC time arm=1 frames=24 us=5014055
+S3CODEC time arm=1 frames=24 us=5014486
+S3CODEC time arm=0 frames=24 us=5008227
+S3CODEC time arm=1 frames=24 us=5013840
+S3CODEC time arm=0 frames=24 us=5008298
+S3CODEC time arm=0 frames=24 us=5008119
+S3CODEC time arm=1 frames=24 us=5014483
+S3CODEC PASS
+# capture 2 of 2: repeat-2
+S3CODEC begin codec=av1 sha=253542b811da8e6dc802b983bb44528917a4862094c56660e6c6703533eaf630 frames=24
+S3CODEC crc arm=0 checked=24 calls=572 hits=0
+S3CODEC crc arm=1 checked=24 calls=572 hits=568
+S3CODEC time arm=0 frames=24 us=5008201
+S3CODEC time arm=1 frames=24 us=5013896
+S3CODEC time arm=1 frames=24 us=5013862
+S3CODEC time arm=0 frames=24 us=5008379
+S3CODEC time arm=1 frames=24 us=5014160
+S3CODEC time arm=0 frames=24 us=5008345
+S3CODEC time arm=0 frames=24 us=5007948
+S3CODEC time arm=1 frames=24 us=5014176
+S3CODEC PASS

@@ -1,0 +1,41 @@
+{
+  "kind": "board",
+  "idf": "v6.1.1",
+  "supplied_elf_sha256": "f61767e388c253483160d7dc418cec98cb4d043b908a77a3dcf29fe8cabd9f5a",
+  "running_elf_sha256": "f61767e388c253483160d7dc418cec98cb4d043b908a77a3dcf29fe8cabd9f5a",
+  "rows": [
+    {
+      "clip": "bbb_mjpeg_160x160_24",
+      "sha256": "7becd147f4289711964e1295a1bc8767e609305bc22acc886c11a46ff1082b78",
+      "target": "esp32c3",
+      "backend": "tjpgd",
+      "version": "R0.03",
+      "tuning": "scalar+internal+O2",
+      "fps": "53.093",
+      "shown_fps": "NA",
+      "panel_status": "not_run",
+      "passes": "20",
+      "decoded": "960",
+      "shown": "0",
+      "crc_checked": "48",
+      "crc_mismatches": "0"
+    },
+    {
+      "clip": "bbb_mjpeg_240x240_24",
+      "sha256": "e4b0650cd2656dfd19704cb4e4ab8ca3122758e6d731a452c1adccf6f2df5653",
+      "target": "esp32c3",
+      "backend": "tjpgd",
+      "version": "R0.03",
+      "tuning": "scalar+internal+O2",
+      "fps": "26.680",
+      "shown_fps": "NA",
+      "panel_status": "not_run",
+      "passes": "20",
+      "decoded": "960",
+      "shown": "0",
+      "crc_checked": "48",
+      "crc_mismatches": "0"
+    }
+  ],
+  "raw_boot_offset": 0
+}

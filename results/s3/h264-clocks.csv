@@ -1,0 +1,10 @@
+build,dc_add,cpu_mhz,octal_psram_mhz,clip,sha256,frames,crc_checked,crc_mismatches,decode_fps,capture,run,min_largest_free_psram_bytes,native_shown_fps,panel_status,decode_ms,csc_ms,scale_ms,lcd_wait_ms,native_drops,stage_execution
+z64,scalar,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,29.579,evidence/s3/h264-clocks/s3-z64-scalar-repeat-2.log,,7340032,,decode only,,,,,,
+z64,SIMD,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,29.958,evidence/s3/h264-clocks/s3-z64-simd-repeat-2.log,,7340032,,decode only,,,,,,
+z64 matched stock,SIMD,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,29.994,evidence/s3/h264-clocks/s3-h264-clock-stock.log,,7340032,,decode only,,,,,,
+z64 PSRAM XIP,SIMD,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,32.210,evidence/s3/h264-clocks/s3-h264-clock-xip.log,,6553600,,decode only,,,,,,
+z64 matched ram40,SIMD,240,40,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,26.585,evidence/s3/h264-clocks/s3-h264-clock-ram40.log,,7340032,,decode only,,,,,,
+z64 CPU sweep,SIMD,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,29.990,evidence/s3/h264-clocks/s3-h264-clock-cpu-sweep.log,1,7340032,,decode only,,,,,,
+z64 CPU sweep,SIMD,160,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,21.582,evidence/s3/h264-clocks/s3-h264-clock-cpu-sweep.log,2,7340032,,decode only,,,,,,
+z64 CPU sweep,SIMD,80,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,11.684,evidence/s3/h264-clocks/s3-h264-clock-cpu-sweep.log,3,7340032,,decode only,,,,,,
+z64 CPU sweep,SIMD,240,80,high_320x192_15,235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,600,30,0,29.989,evidence/s3/h264-clocks/s3-h264-clock-cpu-sweep.log,4,7340032,,decode only,,,,,,

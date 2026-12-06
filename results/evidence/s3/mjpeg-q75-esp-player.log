@@ -1,0 +1,9 @@
+MJPEG BENCH codec=esp_new_jpeg checked=65 timed=126 mean_ms=37.29 p95_ms=40.11 fps=26.81
+R3 playback_backend=esp_new_jpeg valid=1
+MJPEG END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 min_av_ms=-10 max_av_ms=6
+R3 stage=flash_read_crc n=900 mean_us=4538 p50_us=4843 p95_us=5742 max_us=5939
+R3 stage=wait_rgb_slot n=900 mean_us=25189 p50_us=24647 p95_us=36475 max_us=37518
+R3 stage=decode_rgb n=900 mean_us=36760 p50_us=37670 p95_us=39718 max_us=40235
+R3 stage=panel n=900 mean_us=28052 p50_us=28033 p95_us=30591 max_us=31311
+R3 stage=panel_gap n=899 mean_us=66849 p50_us=68180 p95_us=70001 max_us=232104
+R3 VERIFY frames=900 rgb_order_crc=82f3bfb2

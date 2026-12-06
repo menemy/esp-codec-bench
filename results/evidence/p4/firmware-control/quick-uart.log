@@ -1,0 +1,80 @@
+BääÇJ*Õ¡}•µÖùïÈ segmenˇESP-ROM:esp32p4-eco7-20260109
+Build:Jan  9 2026
+rst:0x1 (POWERON),boot:0x10f (SPI_FAST_FLASH_BOOT)
+SPI mode:DIO, clock div:1
+load:0x4ffb60d0,len:0x13cc
+load:0x4ffab2c0,len:0xf68
+load:0x4ffadfc0,len:0x36b4
+entry 0x4ffab2ca
+I (25) boot: ESP-IDF v6.1.1 2nd stage bootloader
+I (27) boot: chip revision: v3.2
+I (27) boot.esp32p4: SPI Speed      : 80MHz
+I (29) boot.esp32p4: SPI Mode       : DIO
+I (33) boot.esp32p4: SPI Flash Size : 16MB
+I (37) boot: Partition Table:
+I (40) boot: ## Label            Usage          Type ST Offset   Length
+I (46) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (53) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (59) boot:  2 factory          factory app      00 00 00010000 007f0000
+I (67) esp_image: segment 0: paddr=00010020 vaddr=40040020 size=38390h (230288) map
+I (110) esp_image: segment 1: paddr=000483b8 vaddr=30100000 size=00224h (   548) load
+I (111) esp_image: segment 2: paddr=000485e4 vaddr=30100230 size=00048h (    72) load
+I (115) esp_image: segment 3: paddr=00048634 vaddr=4ff20000 size=079e4h ( 31204) load
+I (128) esp_image: segment 4: paddr=00050020 vaddr=40000020 size=38704h (231172) map
+I (165) esp_image: segment 5: paddr=0008872c vaddr=4ff279e4 size=0b488h ( 46216) load
+I (175) esp_image: segment 6: paddr=00093bbc vaddr=4ff32e80 size=030b4h ( 12468) load
+I (178) esp_image: segment 7: paddr=00096c78 vaddr=50108000 size=000e0h (   224) load
+I (180) esp_image: segment 8: paddr=00096d60 vaddr=50108180 size=00024h (    36) load
+I (191) boot: Loaded app from partition at offset 0x10000
+I (204) hex_psram: vendor id    : 0x0d (AP)
+I (205) hex_psram: Latency      : 0x01 (Fixed)
+I (205) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+I (206) hex_psram: dev id       : 0x03 (generation 4)
+I (210) hex_psram: density      : 0x07 (256 Mbit)
+I (215) hex_psram: good-die     : 0x06 (Pass)
+I (219) hex_psram: SRF          : 0x02 (Slow Refresh)
+I (224) hex_psram: BurstType    : 0x00 ( Wrap)
+I (228) hex_psram: BurstLen     : 0x03 (2048 Byte)
+I (232) hex_psram: BitMode      : 0x01 (X16 Mode)
+I (237) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)
+I (242) hex_psram: DriveStrength: 0x00 (1/1)
+I (246) MSPI Timing: Enter psram timing tuning
+I (407) esp_psram: Found 32MB PSRAM device
+I (408) esp_psram: Speed: 200MHz
+I (409) hex_psram: psram CS IO is dedicated
+I (410) cpu_start: Multicore app
+I (1326) esp_psram: SPI SRAM memory test OK
+I (1335) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (1336) cpu_start: Pro cpu start user code
+I (1336) cpu_start: cpu freq: 400000000 Hz
+I (1338) app_init: Application information:
+I (1342) app_init: Project name:     h264_bench
+I (1346) app_init: App version:      1
+I (1355) app_init: ELF file SHA256:  2463927a3...
+I (1359) app_init: ESP-IDF:          v6.1.1
+I (1363) efuse_init: Min chip rev:     v3.0
+I (1367) efuse_init: Max chip rev:     v3.99 
+I (1371) efuse_init: Chip rev:         v3.2
+I (1375) heap_init: Initializing. RAM available for dynamic allocation:
+I (1381) heap_init: At 4FF37B60 len 00083460 (525 KiB): RETENT_RAM
+I (1387) heap_init: At 4FFBAFC0 len 00004BF0 (18 KiB): RAM
+I (1392) heap_init: At 501080E0 len 00000020 (0 KiB): RTCRAM
+I (1398) heap_init: At 501081A4 len 00007E5C (31 KiB): RTCRAM
+I (1403) heap_init: At 30100278 len 00001D88 (7 KiB): SPM
+I (1408) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator
+I (1416) spi_flash: detected chip: generic
+I (1419) spi_flash: flash io: dio
+I (1422) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (1428) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (1436) sleep_clock: System sleep clock ICG setting initialization
+I (1441) main_task: Started on CPU0
+I (1461) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (1461) main_task: Calling app_main()
+I (1461) main_task: Returned from app_main()
+H264BENCH,1,begin,board=waveshare-p4-35,idf=v6.1.1,backend=kawakami-h264,clips=1,elf_sha256=2463927a35da98b47577e230398e2ba0aafbbc8d5e819a16cd2036ed8686168d
+I (18051) st7796: version: 1.5.0
+I (18051) st7796_general: LCD panel create success, version: 1.5.0
+I (18281) ESP32_P4_3_5: Display initialized
+I (18281) ESP32_P4_3_5: Setting LCD backlight: 100%
+H264BENCH,1,clip,board=waveshare-p4-35,target=esp32p4,clip=high_320x480_15,sha256=9355e39b8887259f512183d57dca5fb712d1499ac744aa2e1bf53600385de266,backend=kawakami-h264,version=ff39716a38d238397ec997e4a3437f5976a9f10c,tuning=pie+row-worker+sram240k+psram-dpb+O2+panel,panel_w=320,panel_h=480,draw_x=0,draw_y=0,draw_w=320,draw_h=480,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=standalone,profile=high,width=320,height=480,source=testsrc2,stage=custom,input_fps=15,actual_bps=653268,level_idc=21,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=8.228,shown_pacing=source,panel_status=ok,shown=30,heap_largest_before=450560,heap_largest_low=204800,heap_largest_after=450560,psram_largest_before=33030144,psram_largest_low=31981568,psram_largest_after=33030144,fps=40.205,mean_ms=24.332,min_ms=20.682,median_ms=23.544,p95_ms=35.527,max_ms=36.722,cold_idr_ms=36.713,warm_idr_ms=36.671,cpu0_pct=98.172,cpu1_pct=56.331,heap_before=559351,heap_min_before=493408,heap_after=551739,heap_min_after=273356,psram_before=33551716,psram_min_before=33551716,psram_after=33551716,psram_min_after=31998480
+H264BENCH,1,summary,board=waveshare-p4-35,clips=1,ok=1,unsupported=0,errors=0

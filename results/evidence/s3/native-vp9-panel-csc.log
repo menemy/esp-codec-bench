@@ -1,0 +1,46 @@
+S3STAGE begin panel=co5300 converter=ee sha=8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b frames=32 cpu_mhz=240
+S3STAGE crc arm=0 checked=32 rgb_checked=32 shown=32
+S3STAGE crc arm=1 checked=32 rgb_checked=32 shown=32
+S3STAGE crc arm=2 checked=32 rgb_checked=32 shown=32
+S3STAGE crc arm=3 checked=32 rgb_checked=32 shown=32
+S3STAGE time pass=0 arm=0 shown=32 frames=32 us=10624151
+S3STAGE pass=0 core=0 name=csc cycles=576981913 calls=1888 migrated=0
+S3STAGE pass=0 core=0 name=display cycles=226840780 calls=1888 migrated=0
+S3STAGE pass=0 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=1 arm=1 shown=32 frames=32 us=8892969
+S3STAGE pass=1 core=0 name=csc cycles=162286788 calls=1888 migrated=0
+S3STAGE pass=1 core=0 name=display cycles=226833206 calls=1888 migrated=0
+S3STAGE pass=1 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=1 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=2 arm=2 shown=32 frames=32 us=10516388
+S3STAGE pass=2 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=2 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=2 core=1 name=csc cycles=2059239224 calls=1888 migrated=0
+S3STAGE pass=2 core=1 name=display cycles=233462690 calls=1888 migrated=0
+S3STAGE time pass=3 arm=3 shown=32 frames=32 us=8804171
+S3STAGE pass=3 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=3 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=3 core=1 name=csc cycles=618509132 calls=1888 migrated=0
+S3STAGE pass=3 core=1 name=display cycles=1263331069 calls=1888 migrated=0
+S3STAGE time pass=4 arm=3 shown=32 frames=32 us=8807824
+S3STAGE pass=4 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=4 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=4 core=1 name=csc cycles=662974138 calls=1888 migrated=0
+S3STAGE pass=4 core=1 name=display cycles=1174964054 calls=1888 migrated=0
+S3STAGE time pass=5 arm=2 shown=32 frames=32 us=10511828
+S3STAGE pass=5 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=csc cycles=2030905472 calls=1888 migrated=0
+S3STAGE pass=5 core=1 name=display cycles=261007099 calls=1888 migrated=0
+S3STAGE time pass=6 arm=1 shown=32 frames=32 us=8899213
+S3STAGE pass=6 core=0 name=csc cycles=162292794 calls=1888 migrated=0
+S3STAGE pass=6 core=0 name=display cycles=226833346 calls=1888 migrated=0
+S3STAGE pass=6 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=6 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=7 arm=0 shown=32 frames=32 us=10628061
+S3STAGE pass=7 core=0 name=csc cycles=576969427 calls=1888 migrated=0
+S3STAGE pass=7 core=0 name=display cycles=226841460 calls=1888 migrated=0
+S3STAGE pass=7 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=7 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE PASS

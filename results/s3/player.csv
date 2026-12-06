@@ -1,0 +1,28 @@
+codec,input_size,display_size,setting,measurement,measurement_unit,value,evidence,source_report,decode_fps,native_shown_fps,panel_status,decode_ms,csc_ms,scale_ms,lcd_wait_ms,native_drops,stage_execution
+MJPEG,466x466,466x466,Q75,encoded pictures,frames,900,media packing report,evidence/s3/playback/mjpeg-media.log,,,media metadata,,,,,,
+MJPEG,466x466,466x466,Q75,packed size with audio,bytes,25160472,media packing report,evidence/s3/playback/mjpeg-media.log,,,media metadata,,,,,,
+MJPEG,466x466,466x466,Q75,video payload mean,Mbit/s,3.098,media packing report,evidence/s3/playback/mjpeg-media.log,,,media metadata,,,,,,
+MJPEG,466x466,466x466,Q75,video payload peak one second,Mbit/s,3.822,media packing report,evidence/s3/playback/mjpeg-media.log,,,media metadata,,,,,,
+MJPEG,466x466,466x466,Q75,luma PSNR,dB,43.20,media packing report,evidence/s3/playback/mjpeg-media.log,,,media metadata,,,,,,
+VP9,156x156,466x466,fixed,shown,frames,1067,60-second board playback report,evidence/s3/playback/center-square.log,,17.78,native,,,,,13,decode + CSC CPU1 / scale + LCD CPU0
+VP9,156x156,466x466,fixed,scheduled,frames,1080,60-second board playback report,evidence/s3/playback/center-square.log,,17.78,native,,,,,13,decode + CSC CPU1 / scale + LCD CPU0
+VP9,156x156,466x466,fixed,shown,fps,17.78,60-second board playback report,evidence/s3/playback/center-square.log,,17.78,native,,,,,13,decode + CSC CPU1 / scale + LCD CPU0
+VP9,156x156,466x466,fixed,audio underruns,underruns,0,60-second board playback report,evidence/s3/playback/center-square.log,,17.78,native,,,,,13,decode + CSC CPU1 / scale + LCD CPU0
+VP9,156x156 and 234x234,466x466,adaptive,shown,frames,1080,60-second board playback report,evidence/s3/playback/adaptive.log,,18.00,native,,,,,0,decode + CSC CPU1 / scale + LCD CPU0
+VP9,156x156 and 234x234,466x466,adaptive,shown,fps,18.00,60-second board playback report,evidence/s3/playback/adaptive.log,,18.00,native,,,,,0,decode + CSC CPU1 / scale + LCD CPU0
+VP9,234x234,466x466,fixed,estimated decode plus RGB conversion,ms/frame,47 to 53,pixel-count estimate from adaptive frames,evidence/s3/playback/adaptive.log,,,estimate,,,,,,
+VP9,248x248,466x466,fixed,estimated decode plus RGB conversion,ms/frame,53 to 60,pixel-count estimate from adaptive frames,evidence/s3/playback/adaptive.log,,,estimate,,,,,,
+VP9,260x260,466x466,fixed,estimated decode plus RGB conversion,ms/frame,58 to 66,pixel-count estimate from adaptive frames,evidence/s3/playback/adaptive.log,,,estimate,,,,,,
+VP9,466x466,,one thread,native 32-picture excerpt decode,fps,3.652,128 timed pictures per arm and 32 matched CRCs,evidence/s3/playback/row-threading.log,3.652,,decode only,,,,,,
+VP9,466x466,,two row threads,native 32-picture excerpt decode,fps,5.209,128 timed pictures per arm and 32 matched CRCs,evidence/s3/playback/row-threading.log,5.209,,decode only,,,,,,
+VP9,466x466,,one scalar thread,native 32-picture excerpt decode (matched firmware),fps,3.685,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-mc2t.log,3.685,,decode only,,,,,,
+VP9,466x466,,two scalar row threads,native 32-picture excerpt decode (matched firmware),fps,5.064,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-mc2t.log,5.064,,decode only,,,,,,
+VP9,466x466,,two row threads + SIMD motion compensation,native 32-picture excerpt decode (matched firmware),fps,5.480,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-mc2t.log,5.480,,decode only,,,,,,
+VP9,466x466,,one scalar thread,native 32-picture excerpt decode (loop-filter image),fps,3.660,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-row-lpf.log,3.660,,decode only,,,,,,
+VP9,466x466,,two row threads + SIMD loop filter,native 32-picture excerpt decode (loop-filter image),fps,4.983,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-row-lpf.log,4.983,,decode only,,,,,,
+VP9,466x466,,one thread + scalar IDCT,native 32-picture excerpt decode (IDCT image),fps,3.694,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-idct.log,3.694,,decode only,,,,,,
+VP9,466x466,,one thread + SIMD IDCT,native 32-picture excerpt decode (IDCT image),fps,3.444,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-idct.log,3.444,,decode only,,,,,,
+VP9,466x466,,one thread + scalar loop filter,native 32-picture excerpt decode (weighted filter image),fps,3.752,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-weighted-lpf.log,3.752,,decode only,,,,,,
+VP9,466x466,,one thread + uniform-edge and weighted SIMD loop filter,native 32-picture excerpt decode (weighted filter image),fps,3.621,128 timed pictures per arm and 32 matched CRCs,evidence/s3/native-vp9-weighted-lpf.log,3.621,,decode only,,,,,,
+MJPEG,320x192,,scalar column IDCT,FFmpeg 9.1 simple-IDCT decode,fps,50.785,96 timed pictures per arm and 24 matched CRCs,evidence/s3/mjpeg-column-idct.log,50.785,,decode only,,,,,,
+MJPEG,320x192,,EE SIMD column IDCT,FFmpeg 9.1 simple-IDCT decode,fps,71.165,96 timed pictures per arm and 24 matched CRCs,evidence/s3/mjpeg-column-idct.log,71.165,,decode only,,,,,,

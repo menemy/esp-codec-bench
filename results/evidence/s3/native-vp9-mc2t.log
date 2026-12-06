@@ -1,0 +1,18 @@
+S3REF crc threads=1 checked=32
+S3REF time threads=1 frames=32 us=8682310
+S3REF time threads=1 frames=32 us=8684974
+S3CODEC begin codec=vp9 sha=8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b frames=32
+S3CODEC crc arm=0 checked=32 calls=94432 hits=0
+S3CODEC crc arm=1 checked=32 calls=94432 hits=49599
+S3CODEC time arm=0 frames=32 us=6308574
+S3CODEC time arm=1 frames=32 us=5839537
+S3CODEC time arm=1 frames=32 us=5842405
+S3CODEC time arm=0 frames=32 us=6324178
+S3CODEC time arm=1 frames=32 us=5834725
+S3CODEC time arm=0 frames=32 us=6368305
+S3CODEC time arm=0 frames=32 us=6276124
+S3CODEC time arm=1 frames=32 us=5838977
+S3CODEC PASS
+S3REF time threads=1 frames=32 us=8684133
+S3REF time threads=1 frames=32 us=8685083
+S3REF PASS

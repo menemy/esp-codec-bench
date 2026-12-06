@@ -1,0 +1,12 @@
+S3CODEC begin codec=mjpeg sha=94a49def5c6df7ea4dc51acbcd7f1d3f8c21ff20a2b53cf4b90b52eb332062e0 frames=24
+S3CODEC crc arm=0 checked=24 calls=34560 hits=0
+S3CODEC crc arm=1 checked=24 calls=34560 hits=34560
+S3CODEC time arm=0 frames=24 us=472370
+S3CODEC time arm=1 frames=24 us=337392
+S3CODEC time arm=1 frames=24 us=337175
+S3CODEC time arm=0 frames=24 us=472730
+S3CODEC time arm=1 frames=24 us=336989
+S3CODEC time arm=0 frames=24 us=472715
+S3CODEC time arm=0 frames=24 us=472514
+S3CODEC time arm=1 frames=24 us=337419
+S3CODEC PASS

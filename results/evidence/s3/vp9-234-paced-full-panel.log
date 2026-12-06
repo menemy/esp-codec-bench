@@ -1,0 +1,36 @@
+# Boot 1, 60 active intervals, shown FPS 15.00 to 15.00
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-26 max_av_ms=10 boot_to_panel_us=1801229 play_to_panel_us=131723
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=54225588 copy_us=2853641 scale_us=9125119 csc_us=13836491 lcd_submit_us=3084867 lcd_wait_us=776616 end_to_end_us=60609832
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Boot 2, 60 active intervals, shown FPS 15.00 to 15.00
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-10 max_av_ms=10 boot_to_panel_us=1801308 play_to_panel_us=131802
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=53927108 copy_us=2864579 scale_us=9149171 csc_us=13839738 lcd_submit_us=3088841 lcd_wait_us=776992 end_to_end_us=60609440
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Boot 3, 60 active intervals, shown FPS 15.00 to 15.01
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-10 max_av_ms=10 boot_to_panel_us=1801506 play_to_panel_us=131893
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=54918322 copy_us=2870402 scale_us=9097158 csc_us=13831657 lcd_submit_us=3076619 lcd_wait_us=775436 end_to_end_us=60609637
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Boot 4, 60 active intervals, shown FPS 15.00 to 15.01
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-10 max_av_ms=10 boot_to_panel_us=1801507 play_to_panel_us=131898
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=54109639 copy_us=2859925 scale_us=9142911 csc_us=13839788 lcd_submit_us=3088093 lcd_wait_us=776463 end_to_end_us=60609389
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Boot 5, 60 active intervals, shown FPS 15.00 to 15.00
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-10 max_av_ms=10 boot_to_panel_us=1801248 play_to_panel_us=131741
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=54401297 copy_us=2856327 scale_us=9126711 csc_us=13835260 lcd_submit_us=3083833 lcd_wait_us=776198 end_to_end_us=60619486
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Boot 6, 60 active intervals, shown FPS 15.00 to 15.01
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-26 max_av_ms=10 boot_to_panel_us=1801456 play_to_panel_us=131857
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=54211727 copy_us=2859280 scale_us=9136923 csc_us=13838721 lcd_submit_us=3087914 lcd_wait_us=776617 end_to_end_us=60609739
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532

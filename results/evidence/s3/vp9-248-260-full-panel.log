@@ -1,0 +1,24 @@
+# capture 1 of 2: repeat-1, 248x248
+SHOWN begin sha=9da1e7ce79a1b5a5e6b7216fda4d6dabbc57a69f190141a26ae2c47ae9d6e65f frames=16 src=248x248 panel=466x466 decoder=libvpx-vp9 threads=2 decode_core=0 worker_core=1 display_core=1
+SHOWN pass arm=0 check=1 frames=16 shown=0 dropped=0 yuv_checked=16 rgb_checked=0 bytes=0 transfers=0 wall_us=917721 decode_us=836520 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2072528 decode_us=867974 scale_us=361820 csc_us=405158 lcd_submit_us=143987 lcd_wait_us=490175 copy_us=66242 slot_wait_us=975595
+SHOWN pass arm=2 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2126925 decode_us=868831 scale_us=553438 csc_us=386960 lcd_submit_us=125674 lcd_wait_us=480216 copy_us=66237 slot_wait_us=1025872
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=839321 decode_us=838418 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1782156 decode_us=874434 scale_us=310948 csc_us=338933 lcd_submit_us=312751 lcd_wait_us=538410 copy_us=66634 slot_wait_us=780982
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1838707 decode_us=870045 scale_us=373714 csc_us=354228 lcd_submit_us=321484 lcd_wait_us=458772 copy_us=66641 slot_wait_us=838027
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1835424 decode_us=868275 scale_us=337382 csc_us=454916 lcd_submit_us=208938 lcd_wait_us=601719 copy_us=66643 slot_wait_us=836552
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1780383 decode_us=874009 scale_us=365006 csc_us=288465 lcd_submit_us=296047 lcd_wait_us=555291 copy_us=66637 slot_wait_us=779707
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=840472 decode_us=839574 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN PASS
+# capture 2 of 2: repeat-2, 260x260
+SHOWN begin sha=e4401ee8234818031b04b81b4de348874dffb3d62873b4d98c4f8f32e0cf7857 frames=16 src=260x260 panel=466x466 decoder=libvpx-vp9 threads=2 decode_core=0 worker_core=1 display_core=1
+SHOWN pass arm=0 check=1 frames=16 shown=0 dropped=0 yuv_checked=16 rgb_checked=0 bytes=0 transfers=0 wall_us=1020897 decode_us=930903 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2204187 decode_us=957993 scale_us=405668 csc_us=356034 lcd_submit_us=281116 lcd_wait_us=471187 copy_us=73320 slot_wait_us=1000397
+SHOWN pass arm=2 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2265539 decode_us=952470 scale_us=476196 csc_us=311887 lcd_submit_us=306073 lcd_wait_us=376970 copy_us=73331 slot_wait_us=1063550
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=935448 decode_us=934553 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1914368 decode_us=960390 scale_us=442289 csc_us=476673 lcd_submit_us=179788 lcd_wait_us=552924 copy_us=73707 slot_wait_us=819632
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1963735 decode_us=961402 scale_us=497067 csc_us=312986 lcd_submit_us=256188 lcd_wait_us=534742 copy_us=73724 slot_wait_us=863935
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1965835 decode_us=961267 scale_us=473215 csc_us=343073 lcd_submit_us=259408 lcd_wait_us=507957 copy_us=73739 slot_wait_us=866181
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1909148 decode_us=961610 scale_us=313266 csc_us=396366 lcd_submit_us=265436 lcd_wait_us=671503 copy_us=73736 slot_wait_us=813196
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=934626 decode_us=933734 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN PASS

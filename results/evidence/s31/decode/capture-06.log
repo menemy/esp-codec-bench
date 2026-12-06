@@ -1,0 +1,5 @@
+H264BENCH,1,begin,board=mosaico,idf=7b9cc1ac,backend=dav1d,clips=1
+H264LCD,1,run=1,total=1
+H264BENCH,1,clip,board=mosaico,target=esp32s31,clip=bbb_av1_480x320_15,sha256=d16c11aac24ca80633a8aed081b268ed28e7c552dea0380cde7a2f744b29f3e1,backend=dav1d,version=1.5.5,tuning=malloc+pin1,status=ok,passes=8,expected=2400,decoded=2400,dropped=0,failed=0,unattempted=0,variant=experiment,profile=av1,width=480,height=320,source=None,stage=legacy,input_fps=15,actual_bps=717400,level_idc=0,phase=complete,crc_checked=300,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=102400,heap_largest_low=77824,heap_largest_after=102400,psram_largest_before=16515072,psram_largest_low=13107200,psram_largest_after=16515072,fps=5.267,mean_ms=189.560,min_ms=0.157,median_ms=117.331,p95_ms=816.024,max_ms=1234.179,cold_idr_ms=357.724,warm_idr_ms=357.622,cpu0_pct=0.443,cpu1_pct=99.999,heap_before=172207,heap_min_before=138896,heap_after=172207,heap_min_after=111332,psram_before=16769424,psram_min_before=16769424,psram_after=16769424,psram_min_after=13300888
+H264LCD,1,run=1,total=1,draw=ok
+H264BENCH,1,summary,board=mosaico,clips=1,ok=1,unsupported=0,errors=0

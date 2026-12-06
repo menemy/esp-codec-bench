@@ -1,0 +1,163 @@
+VP9 ELF e41349686cbc258be86dd030e2cc5f90e576bea43b4492960f2db9a7a68f60a0
+VP9 PIE boot rounding mode=0
+[==========] Running 4 tests from 1 test suite.
+[ RUN      ] PieHardware.AverageRoundingModes
+VP9 CFG before=00000001 after=00000001
+VP9 AVG mode=0 readback=0 crc=8d71a233 reference=8d71a233
+VP9 CFG before=00000011 after=00000011
+VP9 AVG mode=1 readback=1 crc=8d71a233 reference=8d71a233
+[       OK ] PieHardware.AverageRoundingModes (17 ms)
+[ RUN      ] PieHardware.ConvolutionRoundingModes
+VP9 CFG before=00000001 after=00000005
+VP9 CASE test=convolve a=0 b=0 offset=0 mode=0 readback=0 crc=830621c5 reference=830621c5
+VP9 CFG before=00000011 after=00000015
+VP9 CASE test=convolve a=0 b=0 offset=0 mode=1 readback=1 crc=830621c5 reference=830621c5
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=convolve a=1 b=0 offset=0 mode=0 readback=0 crc=f5f358a4 reference=f5f358a4
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=convolve a=1 b=0 offset=0 mode=1 readback=1 crc=f5f358a4 reference=f5f358a4
+[       OK ] PieHardware.ConvolutionRoundingModes (45 ms)
+[ RUN      ] PieHardware.LoopFilterRoundingModes
+VP9 CFG before=00000001 after=00000005
+VP9 CASE test=horizontal_lpf4 a=4 b=0 offset=0 mode=0 readback=0 crc=7d125cfb reference=7d125cfb
+VP9 CFG before=00000011 after=00000015
+VP9 CASE test=horizontal_lpf4 a=4 b=0 offset=0 mode=1 readback=1 crc=7d125cfb reference=7d125cfb
+[       OK ] PieHardware.LoopFilterRoundingModes (23 ms)
+[ RUN      ] PieHardware.FullAndSparseInverseTransforms
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=4 b=4 offset=0 mode=0 readback=0 crc=f2d20d08 reference=f2d20d08
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=4 b=4 offset=0 mode=1 readback=1 crc=f2d20d08 reference=f2d20d08
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=8 b=4 offset=0 mode=0 readback=0 crc=1e6e4d0d reference=1e6e4d0d
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=8 b=4 offset=0 mode=1 readback=1 crc=1e6e4d0d reference=1e6e4d0d
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=8 b=8 offset=0 mode=0 readback=0 crc=75c41f5c reference=75c41f5c
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=8 b=8 offset=0 mode=1 readback=1 crc=75c41f5c reference=75c41f5c
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=16 b=4 offset=0 mode=0 readback=0 crc=29e00ba6 reference=29e00ba6
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=16 b=4 offset=0 mode=1 readback=1 crc=29e00ba6 reference=29e00ba6
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=16 b=8 offset=0 mode=0 readback=0 crc=a9e10b1f reference=a9e10b1f
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=16 b=8 offset=0 mode=1 readback=1 crc=a9e10b1f reference=a9e10b1f
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=16 b=16 offset=0 mode=0 readback=0 crc=c056ea28 reference=c056ea28
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=16 b=16 offset=0 mode=1 readback=1 crc=c056ea28 reference=c056ea28
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=32 b=8 offset=0 mode=0 readback=0 crc=15515a64 reference=15515a64
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=32 b=8 offset=0 mode=1 readback=1 crc=15515a64 reference=15515a64
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=32 b=16 offset=0 mode=0 readback=0 crc=121145f8 reference=121145f8
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=32 b=16 offset=0 mode=1 readback=1 crc=121145f8 reference=121145f8
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=dct a=32 b=32 offset=0 mode=0 readback=0 crc=2f4d91b6 reference=2f4d91b6
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=dct a=32 b=32 offset=0 mode=1 readback=1 crc=2f4d91b6 reference=2f4d91b6
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=0 offset=0 mode=0 readback=0 crc=f2d20d08 reference=f2d20d08
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=0 offset=0 mode=1 readback=1 crc=f2d20d08 reference=f2d20d08
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=0 offset=1 mode=0 readback=0 crc=5875f5a4 reference=5875f5a4
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=0 offset=1 mode=1 readback=1 crc=5875f5a4 reference=5875f5a4
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=1 offset=0 mode=0 readback=0 crc=5a6c4551 reference=5a6c4551
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=1 offset=0 mode=1 readback=1 crc=5a6c4551 reference=5a6c4551
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=1 offset=1 mode=0 readback=0 crc=81e2f909 reference=81e2f909
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=1 offset=1 mode=1 readback=1 crc=81e2f909 reference=81e2f909
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=2 offset=0 mode=0 readback=0 crc=4634de2f reference=4634de2f
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=2 offset=0 mode=1 readback=1 crc=4634de2f reference=4634de2f
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=2 offset=1 mode=0 readback=0 crc=b518e558 reference=b518e558
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=2 offset=1 mode=1 readback=1 crc=b518e558 reference=b518e558
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=3 offset=0 mode=0 readback=0 crc=4cf21a85 reference=4cf21a85
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=3 offset=0 mode=1 readback=1 crc=4cf21a85 reference=4cf21a85
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=4 b=3 offset=1 mode=0 readback=0 crc=737268d6 reference=737268d6
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=4 b=3 offset=1 mode=1 readback=1 crc=737268d6 reference=737268d6
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=0 offset=0 mode=0 readback=0 crc=75c41f5c reference=75c41f5c
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=0 offset=0 mode=1 readback=1 crc=75c41f5c reference=75c41f5c
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=0 offset=1 mode=0 readback=0 crc=46c47335 reference=46c47335
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=0 offset=1 mode=1 readback=1 crc=46c47335 reference=46c47335
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=1 offset=0 mode=0 readback=0 crc=32c0aa70 reference=32c0aa70
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=1 offset=0 mode=1 readback=1 crc=32c0aa70 reference=32c0aa70
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=1 offset=1 mode=0 readback=0 crc=f0be20db reference=f0be20db
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=1 offset=1 mode=1 readback=1 crc=f0be20db reference=f0be20db
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=2 offset=0 mode=0 readback=0 crc=a8a40401 reference=a8a40401
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=2 offset=0 mode=1 readback=1 crc=a8a40401 reference=a8a40401
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=2 offset=1 mode=0 readback=0 crc=2ba3e75a reference=2ba3e75a
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=2 offset=1 mode=1 readback=1 crc=2ba3e75a reference=2ba3e75a
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=3 offset=0 mode=0 readback=0 crc=766d71ec reference=766d71ec
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=3 offset=0 mode=1 readback=1 crc=766d71ec reference=766d71ec
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=8 b=3 offset=1 mode=0 readback=0 crc=5948cfb7 reference=5948cfb7
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=8 b=3 offset=1 mode=1 readback=1 crc=5948cfb7 reference=5948cfb7
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=0 offset=0 mode=0 readback=0 crc=c056ea28 reference=c056ea28
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=0 offset=0 mode=1 readback=1 crc=c056ea28 reference=c056ea28
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=0 offset=1 mode=0 readback=0 crc=04fe3688 reference=04fe3688
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=0 offset=1 mode=1 readback=1 crc=04fe3688 reference=04fe3688
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=1 offset=0 mode=0 readback=0 crc=0bcb3ca8 reference=0bcb3ca8
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=1 offset=0 mode=1 readback=1 crc=0bcb3ca8 reference=0bcb3ca8
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=1 offset=1 mode=0 readback=0 crc=f89b3a38 reference=f89b3a38
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=1 offset=1 mode=1 readback=1 crc=f89b3a38 reference=f89b3a38
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=2 offset=0 mode=0 readback=0 crc=a39402b6 reference=a39402b6
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=2 offset=0 mode=1 readback=1 crc=a39402b6 reference=a39402b6
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=2 offset=1 mode=0 readback=0 crc=c07a7195 reference=c07a7195
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=2 offset=1 mode=1 readback=1 crc=c07a7195 reference=c07a7195
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=3 offset=0 mode=0 readback=0 crc=6648e92b reference=6648e92b
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=3 offset=0 mode=1 readback=1 crc=6648e92b reference=6648e92b
+VP9 CFG before=00000001 after=00000001
+VP9 CASE test=hybrid a=16 b=3 offset=1 mode=0 readback=0 crc=a6aa522d reference=a6aa522d
+VP9 CFG before=00000011 after=00000011
+VP9 CASE test=hybrid a=16 b=3 offset=1 mode=1 readback=1 crc=a6aa522d reference=a6aa522d
+[       OK ] PieHardware.FullAndSparseInverseTransforms (737 ms)
+[==========] 4 tests from 1 test suite ran. (875 ms total)
+[  PASSED  ] 4 tests.
+VP9 PIE dispatches=8
+VP9 DSP PASS passed=4 failed=0

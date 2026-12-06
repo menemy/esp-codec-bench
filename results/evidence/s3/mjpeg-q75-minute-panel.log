@@ -1,0 +1,8 @@
+J3 begin sha=826f20978e5d3e73831c0e028333b4a4e325e92fd95a6e8052cb82e966d736aa width=466 height=466 frames=900 fixed=-2
+J3 pass arm=0 check=1 frames=900 shown=900 wall_us=178674205 decode_us=60994303 csc_us=59422378 panel_us=26593132 first_us=213485 late15=900 column_cycles=7390769789 calls=4752900 hits=0 internal_largest=135168 psram_largest=7995392
+J3 pass arm=1 check=1 frames=900 shown=900 wall_us=161872890 decode_us=44189829 csc_us=59421993 panel_us=26593850 first_us=193848 late15=900 column_cycles=2909107358 calls=4752900 hits=4752900 internal_largest=135168 psram_largest=7995392
+J3 pass arm=0 check=0 frames=900 shown=900 wall_us=145983276 decode_us=59795408 csc_us=59433561 panel_us=26592958 first_us=176117 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=135168 psram_largest=7995392
+J3 pass arm=1 check=0 frames=900 shown=900 wall_us=128723177 decode_us=42532223 csc_us=59433261 panel_us=26593805 first_us=156878 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=135168 psram_largest=7995392
+J3 pass arm=1 check=0 frames=900 shown=900 wall_us=128717354 decode_us=42529990 csc_us=59433569 panel_us=26592888 first_us=156880 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=135168 psram_largest=7995392
+J3 pass arm=0 check=0 frames=900 shown=900 wall_us=145989240 decode_us=59800294 csc_us=59433777 panel_us=26593858 first_us=176117 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=135168 psram_largest=7995392
+J3 PASS

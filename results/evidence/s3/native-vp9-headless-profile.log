@@ -1,0 +1,119 @@
+S3STAGE begin sha=8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b frames=32 cpu_mhz=240
+S3STAGE crc arm=0 checked=32
+S3STAGE crc arm=1 checked=32
+S3STAGE crc arm=2 checked=32
+S3STAGE time pass=0 arm=0 frames=32 us=9783596
+S3STAGE busy pass=0 core=0 wall_us=9784098 idle_us=8
+S3STAGE busy pass=0 core=1 wall_us=9784124 idle_us=9784103
+S3STAGE pass=0 core=0 name=parse cycles=313488512 calls=76383 migrated=0
+S3STAGE pass=0 core=0 name=entropy cycles=160830792 calls=75388 migrated=0
+S3STAGE pass=0 core=0 name=mc cycles=869833158 calls=23234 migrated=0
+S3STAGE pass=0 core=0 name=itx cycles=141786126 calls=41865 migrated=0
+S3STAGE pass=0 core=0 name=deblock cycles=522175895 calls=6144 migrated=0
+S3STAGE pass=0 core=0 name=intra cycles=32579559 calls=36155 migrated=0
+S3STAGE pass=0 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=parse cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=entropy cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=mc cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=itx cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=deblock cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=intra cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=0 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=1 arm=1 frames=32 us=6817480
+S3STAGE busy pass=1 core=0 wall_us=6819022 idle_us=44915
+S3STAGE busy pass=1 core=1 wall_us=6819035 idle_us=203776
+S3STAGE pass=1 core=0 name=parse cycles=211696806 calls=43059 migrated=0
+S3STAGE pass=1 core=0 name=entropy cycles=107992210 calls=43700 migrated=0
+S3STAGE pass=1 core=0 name=mc cycles=549729047 calls=10487 migrated=0
+S3STAGE pass=1 core=0 name=itx cycles=84351766 calls=16587 migrated=0
+S3STAGE pass=1 core=0 name=deblock cycles=362742948 calls=2880 migrated=0
+S3STAGE pass=1 core=0 name=intra cycles=19388723 calls=13173 migrated=0
+S3STAGE pass=1 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=1 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=1 core=1 name=parse cycles=134611486 calls=33324 migrated=0
+S3STAGE pass=1 core=1 name=entropy cycles=72628840 calls=31688 migrated=0
+S3STAGE pass=1 core=1 name=mc cycles=549239372 calls=12747 migrated=0
+S3STAGE pass=1 core=1 name=itx cycles=118636426 calls=25278 migrated=0
+S3STAGE pass=1 core=1 name=deblock cycles=389364400 calls=3264 migrated=0
+S3STAGE pass=1 core=1 name=intra cycles=32350600 calls=22982 migrated=0
+S3STAGE pass=1 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=1 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=2 arm=2 frames=32 us=6544125
+S3STAGE busy pass=2 core=0 wall_us=6545661 idle_us=35837
+S3STAGE busy pass=2 core=1 wall_us=6545670 idle_us=216824
+S3STAGE pass=2 core=0 name=parse cycles=224923467 calls=39925 migrated=0
+S3STAGE pass=2 core=0 name=entropy cycles=95937678 calls=36251 migrated=0
+S3STAGE pass=2 core=0 name=mc cycles=352955373 calls=11927 migrated=0
+S3STAGE pass=2 core=0 name=itx cycles=129446846 calls=26659 migrated=0
+S3STAGE pass=2 core=0 name=deblock cycles=380899107 calls=2928 migrated=0
+S3STAGE pass=2 core=0 name=intra cycles=32425494 calls=23669 migrated=0
+S3STAGE pass=2 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=2 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=2 core=1 name=parse cycles=198759359 calls=36458 migrated=0
+S3STAGE pass=2 core=1 name=entropy cycles=110212923 calls=39137 migrated=0
+S3STAGE pass=2 core=1 name=mc cycles=319003446 calls=11307 migrated=0
+S3STAGE pass=2 core=1 name=itx cycles=87401544 calls=15206 migrated=0
+S3STAGE pass=2 core=1 name=deblock cycles=465739261 calls=3216 migrated=0
+S3STAGE pass=2 core=1 name=intra cycles=21636365 calls=12486 migrated=0
+S3STAGE pass=2 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=2 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=3 arm=2 frames=32 us=6526802
+S3STAGE busy pass=3 core=0 wall_us=6528322 idle_us=44228
+S3STAGE busy pass=3 core=1 wall_us=6528327 idle_us=207054
+S3STAGE pass=3 core=0 name=parse cycles=234384270 calls=41151 migrated=0
+S3STAGE pass=3 core=0 name=entropy cycles=100990795 calls=36996 migrated=0
+S3STAGE pass=3 core=0 name=mc cycles=328893587 calls=11629 migrated=0
+S3STAGE pass=3 core=0 name=itx cycles=112237899 calls=23940 migrated=0
+S3STAGE pass=3 core=0 name=deblock cycles=413260228 calls=3048 migrated=0
+S3STAGE pass=3 core=0 name=intra cycles=28090067 calls=20351 migrated=0
+S3STAGE pass=3 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=3 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=3 core=1 name=parse cycles=187684028 calls=35232 migrated=0
+S3STAGE pass=3 core=1 name=entropy cycles=104537435 calls=38392 migrated=0
+S3STAGE pass=3 core=1 name=mc cycles=342217691 calls=11605 migrated=0
+S3STAGE pass=3 core=1 name=itx cycles=103935776 calls=17925 migrated=0
+S3STAGE pass=3 core=1 name=deblock cycles=430590505 calls=3096 migrated=0
+S3STAGE pass=3 core=1 name=intra cycles=26021950 calls=15804 migrated=0
+S3STAGE pass=3 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=3 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=4 arm=1 frames=32 us=6815848
+S3STAGE busy pass=4 core=0 wall_us=6817357 idle_us=47553
+S3STAGE busy pass=4 core=1 wall_us=6817363 idle_us=202980
+S3STAGE pass=4 core=0 name=parse cycles=209784625 calls=42274 migrated=0
+S3STAGE pass=4 core=0 name=entropy cycles=95752869 calls=39235 migrated=0
+S3STAGE pass=4 core=0 name=mc cycles=549427438 calls=11887 migrated=0
+S3STAGE pass=4 core=0 name=itx cycles=101018341 calls=23526 migrated=0
+S3STAGE pass=4 core=0 name=deblock cycles=340973759 calls=2832 migrated=0
+S3STAGE pass=4 core=0 name=intra cycles=26796288 calls=20982 migrated=0
+S3STAGE pass=4 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=4 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=4 core=1 name=parse cycles=136017229 calls=34109 migrated=0
+S3STAGE pass=4 core=1 name=entropy cycles=84864916 calls=36153 migrated=0
+S3STAGE pass=4 core=1 name=mc cycles=550169053 calls=11347 migrated=0
+S3STAGE pass=4 core=1 name=itx cycles=101399395 calls=18339 migrated=0
+S3STAGE pass=4 core=1 name=deblock cycles=411493130 calls=3312 migrated=0
+S3STAGE pass=4 core=1 name=intra cycles=25013583 calls=15173 migrated=0
+S3STAGE pass=4 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=4 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE time pass=5 arm=0 frames=32 us=9784337
+S3STAGE busy pass=5 core=0 wall_us=9784816 idle_us=12
+S3STAGE busy pass=5 core=1 wall_us=9784851 idle_us=9784832
+S3STAGE pass=5 core=0 name=parse cycles=313576121 calls=76383 migrated=0
+S3STAGE pass=5 core=0 name=entropy cycles=160768824 calls=75388 migrated=0
+S3STAGE pass=5 core=0 name=mc cycles=869887837 calls=23234 migrated=0
+S3STAGE pass=5 core=0 name=itx cycles=141798637 calls=41865 migrated=0
+S3STAGE pass=5 core=0 name=deblock cycles=522223306 calls=6144 migrated=0
+S3STAGE pass=5 core=0 name=intra cycles=32574457 calls=36155 migrated=0
+S3STAGE pass=5 core=0 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=0 name=display cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=parse cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=entropy cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=mc cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=itx cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=deblock cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=intra cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=csc cycles=0 calls=0 migrated=0
+S3STAGE pass=5 core=1 name=display cycles=0 calls=0 migrated=0
+S3STAGE PASS

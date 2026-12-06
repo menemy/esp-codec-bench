@@ -1,0 +1,30 @@
+# Run 70 loop 1, active seconds: 14.99 FPS = 2, 15.00 FPS = 56, 15.01 FPS = 2
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 2, active seconds: 14.99 FPS = 3, 15.00 FPS = 50, 15.01 FPS = 7
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 3, active seconds: 15.00 FPS = 59, 15.01 FPS = 1
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 4, active seconds: 15.00 FPS = 59, 15.01 FPS = 1
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 5, active seconds: 14.99 FPS = 9, 15.00 FPS = 40, 15.01 FPS = 11
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 6, active seconds: 14.99 FPS = 10, 15.00 FPS = 42, 15.01 FPS = 8
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 7, active seconds: 14.99 FPS = 1, 15.00 FPS = 56, 15.01 FPS = 3
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 8, active seconds: 14.99 FPS = 4, 15.00 FPS = 51, 15.01 FPS = 5
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 9, active seconds: 15.00 FPS = 59, 15.01 FPS = 1
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# Run 70 loop 10, active seconds: 14.99 FPS = 8, 15.00 FPS = 43, 15.01 FPS = 9
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0

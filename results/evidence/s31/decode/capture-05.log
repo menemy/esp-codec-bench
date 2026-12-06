@@ -1,0 +1,5 @@
+H264BENCH,1,begin,board=mosaico,idf=7b9cc1ac,backend=ffmpeg,clips=1
+H264LCD,1,run=1,total=1
+H264BENCH,1,clip,board=mosaico,target=esp32s31,clip=main_480x480_30,sha256=0bf4e1fe9c7c441dc10eb012feb4a1ec3a06ec1464b86cc084d7b56ec26ebcba,backend=ffmpeg,version=9.1,tuning=malloc+O2,status=ok,passes=8,expected=480,decoded=480,dropped=0,failed=0,unattempted=0,variant=experiment,profile=main,width=480,height=480,source=testsrc2,stage=native-main,input_fps=30,actual_bps=1481492,level_idc=30,phase=complete,crc_checked=60,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=110592,heap_largest_low=110592,heap_largest_after=110592,psram_largest_before=16515072,psram_largest_low=13107200,psram_largest_after=16515072,fps=15.096,mean_ms=64.369,min_ms=0.544,median_ms=36.007,p95_ms=135.525,max_ms=140.209,cold_idr_ms=71.719,warm_idr_ms=71.958,cpu0_pct=88.847,cpu1_pct=85.247,heap_before=209883,heap_min_before=94788,heap_after=209675,heap_min_after=37580,psram_before=16767176,psram_min_before=16767176,psram_after=16767176,psram_min_after=13282892
+H264LCD,1,run=1,total=1,draw=ok
+H264BENCH,1,summary,board=mosaico,clips=1,ok=1,unsupported=0,errors=0

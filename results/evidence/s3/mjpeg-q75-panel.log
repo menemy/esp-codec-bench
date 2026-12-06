@@ -1,0 +1,12 @@
+J3 begin sha=43950c6b5d3c91898a658e0968d7a5094797a7c0e480f93b155f53feccf811c8 width=466 height=466 frames=8 fixed=-1
+J3 pass arm=0 check=1 frames=8 shown=8 wall_us=1604273 decode_us=539162 csc_us=543613 panel_us=236431 first_us=212193 late15=8 column_cycles=65886701 calls=42248 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=1 check=1 frames=8 shown=8 wall_us=1453775 decode_us=389547 csc_us=543564 panel_us=236423 first_us=192593 late15=8 column_cycles=25978719 calls=42248 hits=42248 internal_largest=139264 psram_largest=7995392
+J3 pass arm=0 check=0 frames=8 shown=8 wall_us=1320558 decode_us=536984 csc_us=543559 panel_us=236388 first_us=175929 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=1 check=0 frames=8 shown=8 wall_us=1166978 decode_us=383328 csc_us=543672 panel_us=236372 first_us=156705 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=1 check=0 frames=8 shown=8 wall_us=1167078 decode_us=383396 csc_us=543654 panel_us=236415 first_us=156751 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=0 check=0 frames=8 shown=8 wall_us=1320590 decode_us=536923 csc_us=543612 panel_us=236439 first_us=175972 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=1 check=0 frames=8 shown=8 wall_us=1166986 decode_us=383389 csc_us=543605 panel_us=236377 first_us=156765 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=0 check=0 frames=8 shown=8 wall_us=1320566 decode_us=536916 csc_us=543558 panel_us=236492 first_us=175971 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=0 check=0 frames=8 shown=8 wall_us=1320727 decode_us=536984 csc_us=543743 panel_us=236403 first_us=175989 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 pass arm=1 check=0 frames=8 shown=8 wall_us=1167056 decode_us=383321 csc_us=543724 panel_us=236391 first_us=156760 late15=8 column_cycles=0 calls=0 hits=0 internal_largest=139264 psram_largest=7995392
+J3 PASS

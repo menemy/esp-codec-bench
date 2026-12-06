@@ -1,0 +1,15 @@
+J3 begin sha=826f20978e5d3e73831c0e028333b4a4e325e92fd95a6e8052cb82e966d736aa width=466 height=466 frames=900 fixed=-2 csc=ee-jpeg
+J3PIPE begin decode_core=0 display_core=1 rgb_buffers=2 stripe_rows=8 idct=ee
+J3PIPE mode=serial check=1 frames=900 shown=900 transfers=53100 submit_us=5698970 lcd_wait_us=20774569 slot_wait_us=0
+J3 pass arm=0 check=1 frames=900 shown=900 wall_us=118969214 decode_us=44208734 csc_us=16492702 panel_us=26473539 first_us=147067 late15=900 column_cycles=2914860180 calls=4752900 hits=4752900 internal_largest=114688 psram_largest=7995392
+J3PIPE mode=overlap check=1 frames=900 shown=900 transfers=53100 submit_us=6985313 lcd_wait_us=449584 slot_wait_us=8424
+J3 pass arm=1 check=1 frames=900 shown=900 wall_us=60689736 decode_us=45048048 csc_us=20966409 panel_us=7434897 first_us=131045 late15=900 column_cycles=2967210023 calls=4752900 hits=4752900 internal_largest=114688 psram_largest=7602176
+J3PIPE mode=serial check=0 frames=900 shown=900 transfers=53100 submit_us=5700148 lcd_wait_us=20774887 slot_wait_us=0
+J3 pass arm=0 check=0 frames=900 shown=900 wall_us=85772957 decode_us=42561232 csc_us=16500198 panel_us=26475035 first_us=108879 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=114688 psram_largest=7995392
+J3PIPE mode=overlap check=0 frames=900 shown=900 transfers=53100 submit_us=7044892 lcd_wait_us=2061285 slot_wait_us=11870
+J3 pass arm=1 check=0 frames=900 shown=900 wall_us=43860306 decode_us=43763734 csc_us=21077730 panel_us=9106177 first_us=95716 late15=3 column_cycles=0 calls=0 hits=0 internal_largest=114688 psram_largest=7602176
+J3PIPE mode=overlap check=0 frames=900 shown=900 transfers=53100 submit_us=7038116 lcd_wait_us=2061209 slot_wait_us=14021
+J3 pass arm=1 check=0 frames=900 shown=900 wall_us=43859488 decode_us=43758534 csc_us=21074913 panel_us=9099325 first_us=95700 late15=3 column_cycles=0 calls=0 hits=0 internal_largest=114688 psram_largest=7602176
+J3PIPE mode=serial check=0 frames=900 shown=900 transfers=53100 submit_us=5699490 lcd_wait_us=20774753 slot_wait_us=0
+J3 pass arm=0 check=0 frames=900 shown=900 wall_us=85764733 decode_us=42553150 csc_us=16500035 panel_us=26474243 first_us=108913 late15=900 column_cycles=0 calls=0 hits=0 internal_largest=114688 psram_largest=7995392
+J3 PASS

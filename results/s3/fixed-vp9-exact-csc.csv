@@ -1,0 +1,5 @@
+source_size,pass_number,scheduled,decoded,shown,skipped,dropped,decode_service_fps,shown_fps,native_shown_fps,panel_status,viewport,decode_ms,csc_ms,scale_ms,lcd_wait_ms,draw_ms,audio_samples,audio_underruns,final_av_ms,i420_crc_checked,rgb565_crc_checked,capture
+234x234,1,900,900,900,0,0,16.83,15.00,,panel extent unverified,center_square,59.43,5.50,,,50.54,960000,0,3,32,32,evidence/s3/fixed-vp9-exact-csc/s3-fixed234-mc-exact-csc-repeat-1.log
+234x234,2,900,900,900,0,0,16.86,15.00,,panel extent unverified,center_square,59.32,5.50,,,50.56,960000,0,3,32,32,evidence/s3/fixed-vp9-exact-csc/s3-fixed234-mc-exact-csc-repeat-1.log
+260x260,1,900,811,810,89,90,14.61,13.50,,panel extent unverified,center_square,68.45,6.46,,,52.55,960000,0,-6066,32,32,evidence/s3/fixed-vp9-exact-csc/s3-fixed260-mc-exact-csc-repeat-1.log
+260x260,2,900,813,812,87,88,14.64,13.53,,panel extent unverified,center_square,68.30,6.46,,,52.55,960000,0,-5933,32,32,evidence/s3/fixed-vp9-exact-csc/s3-fixed260-mc-exact-csc-repeat-1.log

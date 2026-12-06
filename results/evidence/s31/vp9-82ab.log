@@ -1,0 +1,146 @@
+# capture 1 of 20: 82a, loop 1
+VP9AV PACK_AB loop=1 input=psram output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_LAYOUT phase=idle core=1 y_pitch=384 u_pitch=192 v_pitch=192 y_ext=1 u_ext=0 v_ext=0
+VP9AV R9_CRC frames=900 ordered_i420=a8734b69 expected=a8734b69
+VP9AV DEC_AB phase=idle key=60 key_us=4812282 inter=840 inter_us=26650580
+VP9AV DEC_AB phase=live key=60 key_us=5044291 inter=840 inter_us=28498987
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33543278 pack_us=1955064 srm_csc_scale_us=7300078 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2480751 lcd_wait_us=21318722 end_to_end_us=60223541
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 2 of 20: 82a, loop 2
+VP9AV PACK_AB loop=2 input=internal output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5026918 inter=840 inter_us=28268443
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33295361 pack_us=1778925 srm_csc_scale_us=6868103 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2480763 lcd_wait_us=21331061 end_to_end_us=60227020
+VP9AV R9_AV completed=900 min_ms=-10 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 3 of 20: 82a, loop 3
+VP9AV PACK_AB loop=3 input=internal output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5029130 inter=840 inter_us=28254651
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33283781 pack_us=1778288 srm_csc_scale_us=6862185 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2477231 lcd_wait_us=21332066 end_to_end_us=60225812
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 4 of 20: 82a, loop 4
+VP9AV PACK_AB loop=4 input=psram output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5042054 inter=840 inter_us=28489657
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33531711 pack_us=1914434 srm_csc_scale_us=7293280 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2479635 lcd_wait_us=21316584 end_to_end_us=60225314
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 5 of 20: 82a, loop 5
+VP9AV PACK_AB loop=5 input=psram output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5045660 inter=840 inter_us=28501013
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33546673 pack_us=1912986 srm_csc_scale_us=7297095 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2479467 lcd_wait_us=21316097 end_to_end_us=60224327
+VP9AV R9_AV completed=900 min_ms=-10 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 6 of 20: 82a, loop 6
+VP9AV PACK_AB loop=6 input=internal output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5039484 inter=840 inter_us=28256779
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33296263 pack_us=1782075 srm_csc_scale_us=6874620 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2477762 lcd_wait_us=21327273 end_to_end_us=60222782
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 7 of 20: 82a, loop 7
+VP9AV PACK_AB loop=7 input=internal output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5062637 inter=840 inter_us=28229076
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33291713 pack_us=1789947 srm_csc_scale_us=6910923 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2481162 lcd_wait_us=21331142 end_to_end_us=60220665
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 8 of 20: 82a, loop 8
+VP9AV PACK_AB loop=8 input=psram output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5060497 inter=840 inter_us=28482350
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33542847 pack_us=1922881 srm_csc_scale_us=7312943 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2480713 lcd_wait_us=21317857 end_to_end_us=60220277
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 9 of 20: 82a, loop 9
+VP9AV PACK_AB loop=9 input=psram output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5036868 inter=840 inter_us=28518966
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33555834 pack_us=1916803 srm_csc_scale_us=7298341 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2477623 lcd_wait_us=21332250 end_to_end_us=60220377
+VP9AV R9_AV completed=900 min_ms=-13 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 10 of 20: 82a, loop 10
+VP9AV PACK_AB loop=10 input=internal output=psram input_reserve=10368 output_reserve=29184 band=8 region=216
+VP9AV DEC_AB phase=live key=60 key_us=5025311 inter=840 inter_us=28259669
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=33284980 pack_us=1776642 srm_csc_scale_us=6883824 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2478593 lcd_wait_us=21336077 end_to_end_us=60228609
+VP9AV R9_AV completed=900 min_ms=-10 max_ms=6
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0
+# capture 11 of 20: 82b, loop 1
+VP9AV PACK_AB loop=1 input=psram output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_LAYOUT phase=idle core=1 y_pitch=288 u_pitch=144 v_pitch=144 y_ext=1 u_ext=0 v_ext=0
+VP9AV R9_CRC frames=900 ordered_i420=e6a91d70 expected=e6a91d70
+VP9AV DEC_AB phase=idle key=60 key_us=5531029 inter=840 inter_us=52657479
+VP9AV DEC_AB phase=live key=60 key_us=5273344 inter=796 inter_us=50895649
+VP9AV SHOWN panel=480x480 decoded=856 shown=840 decode_us=56168993 pack_us=7896620 srm_csc_scale_us=6377991 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2317762 lcd_wait_us=19974306 end_to_end_us=60509525
+VP9AV R9_AV completed=840 min_ms=-586 max_ms=13
+VP9AV DISPLAY width=480 height=480 ppa_frames=840 cpu_frames=0
+VP9AV END decoded=856 shown=840 dropped=60 audio_underruns=0 played_samples=960000 skipped=44
+# capture 12 of 20: 82b, loop 2
+VP9AV PACK_AB loop=2 input=internal output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5095964 inter=791 inter_us=50203393
+VP9AV SHOWN panel=480x480 decoded=851 shown=841 decode_us=55299357 pack_us=6973928 srm_csc_scale_us=5722482 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2320018 lcd_wait_us=20002538 end_to_end_us=60407186
+VP9AV R9_AV completed=841 min_ms=-583 max_ms=10
+VP9AV DISPLAY width=480 height=480 ppa_frames=841 cpu_frames=0
+VP9AV END decoded=851 shown=841 dropped=59 audio_underruns=0 played_samples=960000 skipped=49
+# capture 13 of 20: 82b, loop 3
+VP9AV PACK_AB loop=3 input=internal output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5245142 inter=812 inter_us=49589742
+VP9AV SHOWN panel=480x480 decoded=872 shown=862 decode_us=54834884 pack_us=6567652 srm_csc_scale_us=5869874 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2374102 lcd_wait_us=20498325 end_to_end_us=60336826
+VP9AV R9_AV completed=862 min_ms=-613 max_ms=10
+VP9AV DISPLAY width=480 height=480 ppa_frames=862 cpu_frames=0
+VP9AV END decoded=872 shown=862 dropped=38 audio_underruns=0 played_samples=960000 skipped=28
+# capture 14 of 20: 82b, loop 4
+VP9AV PACK_AB loop=4 input=psram output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5218514 inter=811 inter_us=49782324
+VP9AV SHOWN panel=480x480 decoded=871 shown=861 decode_us=55000838 pack_us=7251527 srm_csc_scale_us=6533654 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2371597 lcd_wait_us=20473683 end_to_end_us=60440272
+VP9AV R9_AV completed=861 min_ms=-486 max_ms=13
+VP9AV DISPLAY width=480 height=480 ppa_frames=861 cpu_frames=0
+VP9AV END decoded=871 shown=861 dropped=39 audio_underruns=0 played_samples=960000 skipped=29
+# capture 15 of 20: 82b, loop 5
+VP9AV PACK_AB loop=5 input=psram output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5302798 inter=803 inter_us=50031826
+VP9AV SHOWN panel=480x480 decoded=863 shown=850 decode_us=55334624 pack_us=7480175 srm_csc_scale_us=6441920 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2336525 lcd_wait_us=20212778 end_to_end_us=60417932
+VP9AV R9_AV completed=850 min_ms=-586 max_ms=13
+VP9AV DISPLAY width=480 height=480 ppa_frames=850 cpu_frames=0
+VP9AV END decoded=863 shown=850 dropped=50 audio_underruns=0 played_samples=960000 skipped=37
+# capture 16 of 20: 82b, loop 6
+VP9AV PACK_AB loop=6 input=internal output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5318767 inter=808 inter_us=48994675
+VP9AV SHOWN panel=480x480 decoded=868 shown=863 decode_us=54313442 pack_us=6430816 srm_csc_scale_us=5853217 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2374684 lcd_wait_us=20519498 end_to_end_us=60370976
+VP9AV R9_AV completed=863 min_ms=-516 max_ms=10
+VP9AV DISPLAY width=480 height=480 ppa_frames=863 cpu_frames=0
+VP9AV END decoded=868 shown=863 dropped=37 audio_underruns=0 played_samples=960000 skipped=32
+# capture 17 of 20: 82b, loop 7
+VP9AV PACK_AB loop=7 input=internal output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5125368 inter=806 inter_us=49187261
+VP9AV SHOWN panel=480x480 decoded=866 shown=862 decode_us=54312629 pack_us=6552206 srm_csc_scale_us=5858505 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2367144 lcd_wait_us=20508618 end_to_end_us=60369967
+VP9AV R9_AV completed=862 min_ms=-616 max_ms=10
+VP9AV DISPLAY width=480 height=480 ppa_frames=862 cpu_frames=0
+VP9AV END decoded=866 shown=862 dropped=38 audio_underruns=0 played_samples=960000 skipped=34
+# capture 18 of 20: 82b, loop 8
+VP9AV PACK_AB loop=8 input=psram output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5245313 inter=808 inter_us=49526580
+VP9AV SHOWN panel=480x480 decoded=868 shown=860 decode_us=54771893 pack_us=7454413 srm_csc_scale_us=6517887 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2368995 lcd_wait_us=20454908 end_to_end_us=60401914
+VP9AV R9_AV completed=860 min_ms=-576 max_ms=13
+VP9AV DISPLAY width=480 height=480 ppa_frames=860 cpu_frames=0
+VP9AV END decoded=868 shown=860 dropped=40 audio_underruns=0 played_samples=960000 skipped=32
+# capture 19 of 20: 82b, loop 9
+VP9AV PACK_AB loop=9 input=psram output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5155755 inter=805 inter_us=50167555
+VP9AV SHOWN panel=480x480 decoded=865 shown=854 decode_us=55323310 pack_us=7608901 srm_csc_scale_us=6472544 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2349110 lcd_wait_us=20312019 end_to_end_us=60403527
+VP9AV R9_AV completed=854 min_ms=-586 max_ms=13
+VP9AV DISPLAY width=480 height=480 ppa_frames=854 cpu_frames=0
+VP9AV END decoded=865 shown=854 dropped=46 audio_underruns=0 played_samples=960000 skipped=35
+# capture 20 of 20: 82b, loop 10
+VP9AV PACK_AB loop=10 input=internal output=psram input_reserve=10368 output_reserve=29184 band=16 region=288
+VP9AV DEC_AB phase=live key=60 key_us=5145438 inter=806 inter_us=49560348
+VP9AV SHOWN panel=480x480 decoded=866 shown=859 decode_us=54705786 pack_us=6649914 srm_csc_scale_us=5832084 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2362833 lcd_wait_us=20423465 end_to_end_us=60349242
+VP9AV R9_AV completed=859 min_ms=-513 max_ms=10
+VP9AV DISPLAY width=480 height=480 ppa_frames=859 cpu_frames=0
+VP9AV END decoded=866 shown=859 dropped=41 audio_underruns=0 played_samples=960000 skipped=34

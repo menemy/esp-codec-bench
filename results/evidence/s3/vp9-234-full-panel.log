@@ -1,0 +1,11 @@
+SHOWN begin sha=f744f4fa2083eb7aa1750402c5808bac4c248ece4096517b4907293daa593576 frames=16 src=234x234 panel=466x466 decoder=libvpx-vp9 threads=2 decode_core=0 worker_core=1 display_core=1
+SHOWN pass arm=0 check=1 frames=16 shown=0 dropped=0 yuv_checked=16 rgb_checked=0 bytes=0 transfers=0 wall_us=869905 decode_us=796178 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=1967261 decode_us=828446 scale_us=335940 csc_us=361283 lcd_submit_us=177000 lcd_wait_us=494481 copy_us=59674 slot_wait_us=928088
+SHOWN pass arm=2 check=1 frames=16 shown=16 dropped=0 yuv_checked=16 rgb_checked=16 bytes=6948992 transfers=944 wall_us=2087315 decode_us=822084 scale_us=418599 csc_us=430081 lcd_submit_us=223737 lcd_wait_us=435190 copy_us=59643 slot_wait_us=1047628
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=800286 decode_us=799386 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1679540 decode_us=835350 scale_us=315641 csc_us=359714 lcd_submit_us=239683 lcd_wait_us=543177 copy_us=60086 slot_wait_us=728090
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1786078 decode_us=829048 scale_us=442427 csc_us=369280 lcd_submit_us=227452 lcd_wait_us=517950 copy_us=60067 slot_wait_us=833763
+SHOWN pass arm=2 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1787356 decode_us=827160 scale_us=337263 csc_us=477004 lcd_submit_us=234189 lcd_wait_us=522234 copy_us=60072 slot_wait_us=837034
+SHOWN pass arm=1 check=0 frames=16 shown=16 dropped=0 yuv_checked=0 rgb_checked=0 bytes=6948992 transfers=944 wall_us=1677245 decode_us=831396 scale_us=246615 csc_us=318548 lcd_submit_us=121153 lcd_wait_us=715765 copy_us=60076 slot_wait_us=729765
+SHOWN pass arm=0 check=0 frames=16 shown=0 dropped=0 yuv_checked=0 rgb_checked=0 bytes=0 transfers=0 wall_us=801471 decode_us=800567 scale_us=0 csc_us=0 lcd_submit_us=0 lcd_wait_us=0 copy_us=0 slot_wait_us=0
+SHOWN PASS

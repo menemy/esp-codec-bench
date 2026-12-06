@@ -1,0 +1,71 @@
+VP9AV LOOP 7/10
+VP9AV R9_PARAMS width=384 depth=3 audio_core=0 stripe=16 bus_div=1
+VP9AV decoded_fps=20.01 shown_fps=15.01 dropped=0 audio_underruns=0 av_ms=-16 played_ms=960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=1960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=2960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=3960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=4960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=5960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=6960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=7960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=8960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=9960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=10960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=11960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=12960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=13960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=14960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=15960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=16960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=17960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=18960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=19960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=20960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=21960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=22960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=23960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=24960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=25960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=26960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=27960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=28960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=29960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=30960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=31960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=32960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=33960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=34960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=35960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=36960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=37960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=38960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=39960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=40960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=41960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=42960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=43960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-6 played_ms=44960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=45960 show_age_ms=26
+VP9AV decoded_fps=15.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=46960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=47960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=48960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=49960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=50960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=51960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=52960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=53960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=54960 show_age_ms=26
+VP9AV decoded_fps=13.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=55960 show_age_ms=26
+VP9AV decoded_fps=17.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=56960 show_age_ms=26
+VP9AV decoded_fps=16.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=57960 show_age_ms=26
+VP9AV decoded_fps=14.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=-16 played_ms=58960 show_age_ms=26
+VP9AV decoded_fps=10.00 shown_fps=15.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=59960 show_age_ms=26
+VP9AV decoded_fps=0.00 shown_fps=0.00 dropped=0 audio_underruns=0 av_ms=3 played_ms=60000 show_age_ms=66
+VP9AV R9_STAGE stage=decode n=900 mean_us=44339 p50_us=38731 p95_us=84412 max_us=149033
+VP9AV R9_STAGE stage=panel n=900 mean_us=48641 p50_us=46524 p95_us=61838 max_us=68022
+VP9AV R9_STAGE stage=panel_gap n=899 mean_us=66930 p50_us=68413 p95_us=85249 max_us=315349
+VP9AV SHOWN panel=480x480 decoded=900 shown=900 decode_us=39905341 pack_us=4182733 srm_csc_scale_us=7153104 cpu_csc_us=0 cpu_scale_us=0 lcd_submit_us=2571373 lcd_wait_us=21394196 end_to_end_us=60300190
+VP9AV R9_AV completed=900 min_ms=-16 max_ms=10
+VP9AV R9_START play_to_panel_us=129461 boot_to_panel_us=426442159 largest_internal=23040 min_psram=12467448
+VP9AV DISPLAY width=480 height=480 ppa_frames=900 cpu_frames=0
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0

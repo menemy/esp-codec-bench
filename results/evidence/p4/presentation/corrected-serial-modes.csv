@@ -1,0 +1,17 @@
+clip,decoder,presenter,rotation,width,height,crc_matches,crc_checked,shown_passes,drops,decode_fps,shown_fps,decode_and_dispatch_ms,pack_ms,csc_ms,scale_ms,lcd_fence_ms,presenter_core_mask,decoder_caller_core,csc_engine,scale_engine,lcd_engine
+bbb_480x320,kawakami,CPU,0,480,320,90,90,4,0,36.602,10.261,33.124,0.0,24.354,0.018,39.961,1,0,CPU,identity,SPI DMA and caller fence
+bbb_480x320,kawakami,PPA,0,480,320,90,90,4,0,36.602,12.252,33.117,5.271,3.244,0.027,39.962,1,0,PPA SRM,identity,SPI DMA and caller fence
+bbb_480x320,openh264,CPU,0,480,320,4,90,4,0,23.021,9.241,44.067,0.0,24.174,0.018,39.957,1,1,CPU,identity,SPI DMA and caller fence
+bbb_480x320,openh264,PPA,0,480,320,4,90,4,0,23.021,10.782,43.992,5.553,3.21,0.026,39.964,1,1,PPA SRM,identity,SPI DMA and caller fence
+bbb_332x720,kawakami,CPU,0,480,320,90,90,4,0,27.064,7.677,45.863,0.0,37.243,7.205,39.956,1,0,CPU,CPU nearest,SPI DMA and caller fence
+bbb_332x720,kawakami,PPA,0,480,320,90,90,4,0,27.064,8.996,45.866,8.137,4.857,12.332,39.963,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+bbb_332x720,kawakami,CPU,90,480,320,90,90,4,0,27.064,7.188,45.854,0.0,37.243,16.059,39.971,1,0,CPU,CPU nearest,SPI DMA and caller fence
+bbb_332x720,kawakami,PPA,90,480,320,90,90,4,0,27.064,9.036,45.861,8.137,4.857,11.854,39.957,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+bbb_332x720,openh264,CPU,0,480,320,4,90,4,0,15.566,6.63,65.32,0.0,38.357,7.199,39.949,1,1,CPU,CPU nearest,SPI DMA and caller fence
+bbb_332x720,openh264,PPA,0,480,320,4,90,4,0,15.566,7.633,65.234,8.663,4.806,12.342,39.961,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+bbb_332x720,openh264,CPU,90,480,320,4,90,4,0,15.566,6.267,65.229,0.0,38.357,16.022,39.967,1,1,CPU,CPU nearest,SPI DMA and caller fence
+bbb_332x720,openh264,PPA,90,480,320,4,90,4,0,15.566,7.665,65.183,8.663,4.806,11.861,39.956,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+captured_high,kawakami,CPU,0,480,320,90,90,4,0,37.358,8.558,34.95,0.0,34.165,7.769,39.971,1,0,CPU,CPU nearest,SPI DMA and caller fence
+captured_high,kawakami,PPA,0,480,320,90,90,4,0,37.358,10.187,34.949,7.932,4.394,10.934,39.958,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+captured_high,openh264,CPU,0,480,320,1,90,4,0,21.073,7.659,48.738,0.0,34.065,7.799,39.963,1,1,CPU,CPU nearest,SPI DMA and caller fence
+captured_high,openh264,PPA,0,480,320,1,90,4,0,21.073,8.935,48.414,8.236,4.379,10.937,39.956,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence

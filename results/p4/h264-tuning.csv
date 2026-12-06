@@ -1,0 +1,13 @@
+input_size,input_fps,arm,statistic,completed_runs,baseline_fps,main_fps,high_fps,capture,native_shown_fps,panel_status,decode_ms,csc_ms,scale_ms,lcd_wait_ms,native_drops,stage_execution,fixture_scope
+480x320,15,residual cache + PIE IDCT4 (syntax trial control),mean,3,55.405,51.457,39.702,evidence/p4/tuning/residual-cache-pie-idct4-syntax-trial-control--mean.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add CABAC syntax renormalization,mean,3,55.502,51.955,40.064,evidence/p4/tuning/add-cabac-syntax-renormalization-mean.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,residual cache + PIE IDCT4 (DC8 trial control),mean,3,55.408,51.456,39.703,evidence/p4/tuning/residual-cache-pie-idct4-dc8-trial-control--mean.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add DC-only 8x8,mean,3,55.741,51.642,41.084,evidence/p4/tuning/add-dc-only-8x8-mean.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add DC-only 8x8 and CABAC syntax renormalization,run 1,1,55.639,51.980,41.239,evidence/p4/tuning/add-dc-only-8x8-and-cabac-syntax-renormalization-run-1.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add DC-only 8x8 and CABAC syntax renormalization,run 2,1,55.628,51.985,41.242,evidence/p4/tuning/add-dc-only-8x8-and-cabac-syntax-renormalization-run-2.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,DC-only 8x8 (paired combined trial control),run 1,1,55.737,51.638,41.082,evidence/p4/tuning/dc-only-8x8-paired-combined-trial-control--run-1.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,DC-only 8x8 (paired combined trial control),run 2,1,55.733,51.641,41.085,evidence/p4/tuning/dc-only-8x8-paired-combined-trial-control--run-2.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,DC-only 8x8 (paired combined trial control),run 3,1,55.741,51.638,41.082,evidence/p4/tuning/dc-only-8x8-paired-combined-trial-control--run-3.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,DC-only 8x8 (paired combined trial control),mean,3,55.737,51.639,41.083,evidence/p4/tuning/dc-only-8x8-paired-combined-trial-control--mean.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add DC-only 8x8 and CABAC syntax renormalization,run 3,1,55.637,51.992,41.237,evidence/p4/tuning/add-dc-only-8x8-and-cabac-syntax-renormalization-run-3.log,,decode only,,,,,,,synthetic testsrc2 only
+480x320,15,add DC-only 8x8 and CABAC syntax renormalization,mean,3,55.635,51.986,41.239,evidence/p4/tuning/add-dc-only-8x8-and-cabac-syntax-renormalization-mean.log,,decode only,,,,,,,synthetic testsrc2 only

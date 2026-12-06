@@ -1,0 +1,5 @@
+J12 begin codec=vp9 sha=8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b frames=32 idf=v6.1.1 rev=2 cpu=240 psram=80
+J12 crc checked=32 cold_first_us=384159 largest_internal_low=167936 largest_psram_low=3932160
+J12 time pass=0 frames=32 us=5586747 p50_us=152528 p95_us=323839
+J12 time pass=1 frames=32 us=5579100 p50_us=152618 p95_us=322085
+J12 PASS

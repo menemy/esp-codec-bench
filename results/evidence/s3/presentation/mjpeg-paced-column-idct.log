@@ -1,0 +1,10 @@
+# repeat-1 Q75 466x466 with AAC
+R3 playback_backend=ffmpeg_mjpeg valid=1
+MJPEG END decoded=637 shown=636 dropped=264 audio_underruns=0 played_samples=960000 min_av_ms=-193 max_av_ms=6
+R3 stage=flash_read_crc n=900 mean_us=4551 p50_us=4921 p95_us=5749 max_us=5967
+R3 stage=wait_rgb_slot n=637 mean_us=3 p50_us=3 p95_us=5 max_us=30
+R3 stage=decode_rgb n=637 mean_us=88457 p50_us=89672 p95_us=92200 max_us=92927
+R3 stage=panel n=636 mean_us=32703 p50_us=31922 p95_us=35291 max_us=35939
+R3 stage=panel_gap n=635 mean_us=94964 p50_us=96860 p95_us=100962 max_us=402138
+R3 IDCT simd=1 frames=900 yuv_order_crc=10c34d0e calls=4752900 hits=4752900
+R3 VERIFY frames=900 rgb_order_crc=452afb38

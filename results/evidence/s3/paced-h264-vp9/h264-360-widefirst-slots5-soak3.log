@@ -1,0 +1,11 @@
+I (912) app_init: ELF file SHA256:  39e86cad6...
+PLAY FRAME_SLOTS available=5
+S3VTAP cases=144 scalar_crc=3dae1572 kernel_crc=3dae1572 enabled=1
+S3PUT16 cases=192 scalar_crc=4b23b7db kernel_crc=4b23b7db enabled=1
+PLAY CRC PASS frames=12
+PLAY START codec=h264 fps=24 size=360 internal=49399 largest=25600
+PLAY PUT16 wide=406342 pair=170 scalar=5825
+PLAY VTAP direct=52956 staged=22945 scalar=0
+PLAY SCREEN DONE fps_tenths=200
+PLAY SYNC mean_lag_ms=155 max_lag_ms=374
+PLAY END codec=h264 size=360 source_fps=24 frames=1440 shown=1198 dropped=242 decoded=1200 seeks=49 post_end=1 last_index=1432 audio_samples=960000 underruns=0 wall_us=60000027 offset_us=-333334

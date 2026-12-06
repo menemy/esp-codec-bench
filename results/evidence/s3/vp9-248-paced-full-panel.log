@@ -1,0 +1,21 @@
+# Complete boot 1, active seconds by rounded shown FPS: 14 FPS = 7, 15 FPS = 46, 16 FPS = 7
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-113 max_av_ms=6 boot_to_panel_us=1839026 play_to_panel_us=142577
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=57359748 copy_us=3157498 scale_us=13868983 csc_us=13972840 lcd_submit_us=3265531 lcd_wait_us=778436 end_to_end_us=60663245
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=471f3807 expected_i420=c6a8de41 expected_panel=471f3807
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Complete boot 2, active seconds by rounded shown FPS: 14 FPS = 7, 15 FPS = 46, 16 FPS = 7
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-123 max_av_ms=6 boot_to_panel_us=1839076 play_to_panel_us=142622
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=57363548 copy_us=3152557 scale_us=13894185 csc_us=13977573 lcd_submit_us=3273207 lcd_wait_us=778951 end_to_end_us=60663432
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=471f3807 expected_i420=c6a8de41 expected_panel=471f3807
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532
+# Complete boot 3, active seconds by rounded shown FPS: 14 FPS = 7, 15 FPS = 46, 16 FPS = 7
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-113 max_av_ms=6 boot_to_panel_us=1839077 play_to_panel_us=142623
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=nearest decoded=900 shown=900 decode_us=57361602 copy_us=3159835 scale_us=13877911 csc_us=13974446 lcd_submit_us=3263891 lcd_wait_us=779028 end_to_end_us=60667455
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=471f3807 expected_i420=c6a8de41 expected_panel=471f3807
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=148ab532 expected_i420=d6afc9d3 expected_panel=148ab532

@@ -1,0 +1,64 @@
+{
+  "clips": [
+    {
+      "name": "bbb",
+      "frames": 16,
+      "width": 256,
+      "height": 160,
+      "fps": 15,
+      "offsets": [
+        0,
+        13331,
+        26734,
+        40139,
+        53495,
+        66592,
+        79747,
+        92978,
+        106233,
+        119542,
+        132798,
+        146023,
+        159236,
+        172462,
+        184741,
+        197119,
+        209338
+      ],
+      "sha256": "5c603b890b62b3c277f73d5b3a687bf583921c449765fe88b31670d58f5429d9",
+      "ref_sha256": "3f6851545782af234ba8c067106374f1dd8bc040e53713e479731bd3724875fc",
+      "historical_packet_sha256": "e7fcf743d77b3b5124d42583d812a314ffb809e697384e055c496db8e94f7db8"
+    },
+    {
+      "name": "rect",
+      "frames": 16,
+      "width": 256,
+      "height": 160,
+      "fps": 15,
+      "offsets": [
+        0,
+        1944,
+        3620,
+        5591,
+        7579,
+        9506,
+        11551,
+        13401,
+        15269,
+        17259,
+        18974,
+        20936,
+        22957,
+        24904,
+        26911,
+        28698,
+        30478
+      ],
+      "sha256": "5f6e8a3d05212e6463fabb30af1b0484106cfac7ee1927ae3ee3f85ebcba6a87",
+      "ref_sha256": "008430533e2eaeaa4ddeb5db52f578fc846c3b45aff83662a0d84742a09b86da",
+      "historical_packet_sha256": "1d92aa491e77fe85eb76ef79e4800ba4e885bbfc1184ab959d649ba5c9dd319f"
+    }
+  ],
+  "credit": "Big Buck Bunny \u00a9 2008 Blender Foundation, CC BY 3.0. Seconds 120 onward, 16 frames at 15 fps; synthetic rectangle generated locally.",
+  "quality": 88
+}

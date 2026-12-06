@@ -1,0 +1,10 @@
+# Boot 74
+VP9AV preparing 288x288 15 fps, AAC-LC mono 16000 Hz
+VP9AV audio feeder primed, starting stats
+VP9AV before stats internal_free=3759 largest=2432
+VP9AV stats create_rc=-1
+# Boot 80a
+VP9AV preparing 288x288 15 fps, AAC-LC mono 16000 Hz
+VP9AV audio feeder primed, starting stats
+VP9AV before stats internal_free=3695 largest=2432
+VP9AV stats create_rc=-1

@@ -1,0 +1,9 @@
+experiment,arm,sha256,decode_fps,native_shown_fps,panel_status,decode_ms,csc_ms,scale_ms,lcd_wait_ms,native_drops,stage_execution,lcd_submit_wait_ms,capture
+panel profile,0,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,2.426,native,,61.542,0,,0,decode CPU0 / CSC CPU0 / scale bypass / LCD CPU0 + QSPI DMA,29.566,evidence/s3/native-vp9-panel.log
+panel profile,1,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.103,native,,61.542,0,,0,decode CPU0 + CPU1 / CSC CPU0 / scale bypass / LCD CPU0 + QSPI DMA,29.544,evidence/s3/native-vp9-panel.log
+panel profile,2,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.210,native,,61.541,0,,0,decode CPU0 + CPU1 / CSC CPU0 / scale bypass / LCD CPU0 + QSPI DMA,29.544,evidence/s3/native-vp9-panel.log
+panel profile,3,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.252,native,,205.223,0,,0,decode CPU0 + CPU1 / CSC CPU1 / scale bypass / LCD CPU1 + QSPI DMA,72.153,evidence/s3/native-vp9-panel.log
+CSC comparison,0,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.011,native,,75.127,0,,0,decode CPU0 + CPU1 / CSC CPU0 / scale bypass / LCD CPU0 + QSPI DMA,29.537,evidence/s3/native-vp9-panel-csc.log
+CSC comparison,1,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.597,native,,21.131,0,,0,decode CPU0 + CPU1 / CSC CPU0 / scale bypass / LCD CPU0 + QSPI DMA,29.536,evidence/s3/native-vp9-panel-csc.log
+CSC comparison,2,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.044,native,,266.285,0,,0,decode CPU0 + CPU1 / CSC CPU1 / scale bypass / LCD CPU1 + QSPI DMA,32.192,evidence/s3/native-vp9-panel-csc.log
+CSC comparison,3,8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b,,3.634,native,,83.430,0,,0,decode CPU0 + CPU1 / CSC CPU1 / scale bypass / LCD CPU1 + QSPI DMA,158.743,evidence/s3/native-vp9-panel-csc.log

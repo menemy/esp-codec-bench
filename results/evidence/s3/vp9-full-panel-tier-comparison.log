@@ -1,0 +1,87 @@
+# capture 1 of 14: repeat-2, 234x234, bilinear, boot 1, 4/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-70 max_av_ms=10 boot_to_panel_us=1791131 play_to_panel_us=139659
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57582202 copy_us=2890864 scale_us=16039004 csc_us=13937628 lcd_submit_us=3304397 lcd_wait_us=803710 end_to_end_us=60622568
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 2 of 14: repeat-2, 234x234, bilinear, boot 2, 3/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-56 max_av_ms=10 boot_to_panel_us=1791151 play_to_panel_us=139678
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57527829 copy_us=2905844 scale_us=16045240 csc_us=13939181 lcd_submit_us=3304799 lcd_wait_us=803416 end_to_end_us=60627561
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 3 of 14: repeat-2, 234x234, bilinear, boot 3, 4/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-56 max_av_ms=10 boot_to_panel_us=1791125 play_to_panel_us=139653
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57584511 copy_us=2899283 scale_us=16050852 csc_us=13938248 lcd_submit_us=3304626 lcd_wait_us=803096 end_to_end_us=60632481
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 4 of 14: repeat-2, 234x234, bilinear, boot 4, 3/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-56 max_av_ms=10 boot_to_panel_us=1791131 play_to_panel_us=139659
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57586248 copy_us=2887602 scale_us=16028801 csc_us=13935822 lcd_submit_us=3300022 lcd_wait_us=803083 end_to_end_us=60622420
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 5 of 14: repeat-2, 234x234, bilinear, boot 5, 4/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-60 max_av_ms=6 boot_to_panel_us=1791216 play_to_panel_us=139744
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57570983 copy_us=2891134 scale_us=16038412 csc_us=13938362 lcd_submit_us=3304217 lcd_wait_us=803546 end_to_end_us=60616526
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 6 of 14: repeat-2, 234x234, bilinear, boot 6, 7/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-63 max_av_ms=10 boot_to_panel_us=1791132 play_to_panel_us=139659
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57583384 copy_us=2890772 scale_us=16046387 csc_us=13938851 lcd_submit_us=3306510 lcd_wait_us=803433 end_to_end_us=60622128
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 7 of 14: repeat-2, 248x248, bilinear, boot 1, 9/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-133 max_av_ms=10 boot_to_panel_us=1830107 play_to_panel_us=147647
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57418891 copy_us=3147061 scale_us=17062754 csc_us=14024976 lcd_submit_us=3385914 lcd_wait_us=807702 end_to_end_us=60727361
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=aa7be39a expected_i420=c6a8de41 expected_panel=aa7be39a
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 8 of 14: repeat-2, 248x248, bilinear, boot 2, 7/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-153 max_av_ms=10 boot_to_panel_us=1830144 play_to_panel_us=147581
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57413437 copy_us=3155927 scale_us=17060670 csc_us=14023822 lcd_submit_us=3384333 lcd_wait_us=807513 end_to_end_us=60729192
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=aa7be39a expected_i420=c6a8de41 expected_panel=aa7be39a
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 9 of 14: repeat-2, 248x248, bilinear, boot 3, 8/60 active seconds below 15 shown FPS
+VP9AV END decoded=900 shown=900 dropped=0 audio_underruns=0 played_samples=960000 skipped=0 sharp_decoded=900 sharp_shown=900
+VP9AV J6_PANEL completed=900 min_av_ms=-143 max_av_ms=10 boot_to_panel_us=1830135 play_to_panel_us=147554
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=27000
+VP9AV SHOWN panel=466x466 filter=bilinear decoded=900 shown=900 decode_us=57420542 copy_us=3148886 scale_us=17064200 csc_us=14024302 lcd_submit_us=3386494 lcd_wait_us=807445 end_to_end_us=60729466
+VP9AV J6_CRC side=248 frames=900 i420=c6a8de41 panel=aa7be39a expected_i420=c6a8de41 expected_panel=aa7be39a
+VP9AV J6_CRC side=234 frames=900 i420=d6afc9d3 panel=43bbf88a expected_i420=d6afc9d3 expected_panel=43bbf88a
+# capture 10 of 14: repeat-2, 260x260, nearest, boot 1, 19/60 active seconds below 15 shown FPS
+VP9AV END decoded=897 shown=896 dropped=4 audio_underruns=0 played_samples=960000 skipped=3 sharp_decoded=897 sharp_shown=896
+VP9AV J6_PANEL completed=896 min_av_ms=-366 max_av_ms=6 boot_to_panel_us=1831010 play_to_panel_us=156503
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=26880
+VP9AV SHOWN panel=466x466 filter=nearest decoded=897 shown=896 decode_us=57287395 copy_us=3477018 scale_us=15354586 csc_us=14016164 lcd_submit_us=3466326 lcd_wait_us=798404 end_to_end_us=60823370
+VP9AV J6_CRC side=260 frames=900 i420=1a52028c panel=23ce1947 expected_i420=1a52028c expected_panel=23ce1947
+# capture 11 of 14: repeat-2, 260x260, nearest, boot 2, 20/60 active seconds below 15 shown FPS
+VP9AV END decoded=897 shown=896 dropped=4 audio_underruns=0 played_samples=960000 skipped=3 sharp_decoded=897 sharp_shown=896
+VP9AV J6_PANEL completed=896 min_av_ms=-370 max_av_ms=6 boot_to_panel_us=1830975 play_to_panel_us=156479
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=26880
+VP9AV SHOWN panel=466x466 filter=nearest decoded=897 shown=896 decode_us=57290397 copy_us=3481916 scale_us=15345850 csc_us=14016792 lcd_submit_us=3464928 lcd_wait_us=798145 end_to_end_us=60831612
+VP9AV J6_CRC side=260 frames=900 i420=1a52028c panel=23ce1947 expected_i420=1a52028c expected_panel=23ce1947
+# capture 12 of 14: repeat-2, 260x260, nearest, boot 3, 21/60 active seconds below 15 shown FPS
+VP9AV END decoded=897 shown=896 dropped=4 audio_underruns=0 played_samples=960000 skipped=3 sharp_decoded=897 sharp_shown=896
+VP9AV J6_PANEL completed=896 min_av_ms=-366 max_av_ms=6 boot_to_panel_us=1831002 play_to_panel_us=156495
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=26880
+VP9AV SHOWN panel=466x466 filter=nearest decoded=897 shown=896 decode_us=57286711 copy_us=3479229 scale_us=15355321 csc_us=14016888 lcd_submit_us=3466475 lcd_wait_us=798754 end_to_end_us=60825645
+VP9AV J6_CRC side=260 frames=900 i420=1a52028c panel=23ce1947 expected_i420=1a52028c expected_panel=23ce1947
+# capture 13 of 14: repeat-2, 260x260, nearest, boot 4, 20/60 active seconds below 15 shown FPS
+VP9AV END decoded=897 shown=896 dropped=4 audio_underruns=0 played_samples=960000 skipped=3 sharp_decoded=897 sharp_shown=896
+VP9AV J6_PANEL completed=896 min_av_ms=-366 max_av_ms=6 boot_to_panel_us=1831005 play_to_panel_us=156508
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=26880
+VP9AV SHOWN panel=466x466 filter=nearest decoded=897 shown=896 decode_us=57290756 copy_us=3479927 scale_us=15351261 csc_us=14017004 lcd_submit_us=3465626 lcd_wait_us=798855 end_to_end_us=60829227
+VP9AV J6_CRC side=260 frames=900 i420=1a52028c panel=23ce1947 expected_i420=1a52028c expected_panel=23ce1947
+# capture 14 of 14: repeat-2, 260x260, nearest, boot 5, 19/60 active seconds below 15 shown FPS
+VP9AV END decoded=897 shown=896 dropped=4 audio_underruns=0 played_samples=960000 skipped=3 sharp_decoded=897 sharp_shown=896
+VP9AV J6_PANEL completed=896 min_av_ms=-360 max_av_ms=6 boot_to_panel_us=1830967 play_to_panel_us=156470
+VP9AV PIPE2 decode_core=0 display_core=1 row_helper_core=1 dma_buffers=2 band_rows=16 completed_bands=26880
+VP9AV SHOWN panel=466x466 filter=nearest decoded=897 shown=896 decode_us=57286894 copy_us=3476614 scale_us=15350051 csc_us=14015555 lcd_submit_us=3467674 lcd_wait_us=799051 end_to_end_us=60822767
+VP9AV J6_CRC side=260 frames=900 i420=1a52028c panel=23ce1947 expected_i420=1a52028c expected_panel=23ce1947

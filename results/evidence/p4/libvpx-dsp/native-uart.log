@@ -1,0 +1,85 @@
+VP9 ELF b483992b7f7266732a066067514a6e98f689a6c742aa1a63524fb1f12d54a7e3
+VP9 PIE boot rounding mode=0
+[==========] Running 157 tests from 5 test suites.
+[ RUN      ] PieHardware.AverageRoundingModes
+VP9 AVG mode=0 readback=0 crc=8d71a233 reference=8d71a233
+VP9 AVG mode=1 readback=1 crc=8d71a233 reference=8d71a233
+[       OK ] PieHardware.AverageRoundingModes (10 ms)
+[ RUN      ] PieHardware.ConvolutionRoundingModes
+./main/pie_modes.cc:70: Failure
+Expected equality of these values:
+./main/pie_modes.cc:70: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.ConvolutionRoundingModes (25 ms)
+[ RUN      ] PieHardware.LoopFilterRoundingModes
+./main/pie_modes.cc:98: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.LoopFilterRoundingModes (12 ms)
+[ RUN      ] PieHardware.FullAndSparseInverseTransforms
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:134: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+./main/pie_modes.cc:163: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.FullAndSparseInverseTransforms (426 ms)

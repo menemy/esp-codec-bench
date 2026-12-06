@@ -1,0 +1,165 @@
+VP9 ELF 84f8dd068637ed2d538b2adfa665f0f91ee4eba5ac47cd3c7275b8e8c30c9cb8
+VP9 PIE boot rounding mode=0
+[==========] Running 4 tests from 1 test suite.
+[ RUN      ] PieHardware.AverageRoundingModes
+VP9 AVG mode=0 readback=0 crc=8d71a233 reference=8d71a233
+VP9 AVG mode=1 readback=1 crc=8d71a233 reference=8d71a233
+[       OK ] PieHardware.AverageRoundingModes (10 ms)
+[ RUN      ] PieHardware.ConvolutionRoundingModes
+VP9 CASE test=convolve a=0 b=0 offset=0 mode=0 readback=0 crc=830621c5 reference=830621c5
+VP9 CASE test=convolve a=0 b=0 offset=0 mode=1 readback=1 crc=42acf3b3 reference=830621c5
+./main/pie_modes.cc:79: Failure
+Expected equality of these values:
+VP9 CASE test=convolve a=1 b=0 offset=0 mode=0 readback=0 crc=f5f358a4 reference=f5f358a4
+VP9 CASE test=convolve a=1 b=0 offset=0 mode=1 readback=1 crc=cc2e0c82 reference=f5f358a4
+./main/pie_modes.cc:79: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.ConvolutionRoundingModes (57 ms)
+[ RUN      ] PieHardware.LoopFilterRoundingModes
+VP9 CASE test=horizontal_lpf4 a=4 b=0 offset=0 mode=0 readback=0 crc=7d125cfb reference=7d125cfb
+VP9 CASE test=horizontal_lpf4 a=4 b=0 offset=0 mode=1 readback=1 crc=bae8b5ce reference=7d125cfb
+./main/pie_modes.cc:108: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.LoopFilterRoundingModes (29 ms)
+[ RUN      ] PieHardware.FullAndSparseInverseTransforms
+VP9 CASE test=dct a=4 b=4 offset=0 mode=0 readback=0 crc=f2d20d08 reference=f2d20d08
+VP9 CASE test=dct a=4 b=4 offset=0 mode=1 readback=1 crc=af4ca102 reference=f2d20d08
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=8 b=4 offset=0 mode=0 readback=0 crc=1e6e4d0d reference=1e6e4d0d
+VP9 CASE test=dct a=8 b=4 offset=0 mode=1 readback=1 crc=614ec71e reference=1e6e4d0d
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=8 b=8 offset=0 mode=0 readback=0 crc=75c41f5c reference=75c41f5c
+VP9 CASE test=dct a=8 b=8 offset=0 mode=1 readback=1 crc=cec68b10 reference=75c41f5c
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=16 b=4 offset=0 mode=0 readback=0 crc=29e00ba6 reference=29e00ba6
+VP9 CASE test=dct a=16 b=4 offset=0 mode=1 readback=1 crc=2d33351d reference=29e00ba6
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=16 b=8 offset=0 mode=0 readback=0 crc=a9e10b1f reference=a9e10b1f
+VP9 CASE test=dct a=16 b=8 offset=0 mode=1 readback=1 crc=b2ce9b09 reference=a9e10b1f
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=16 b=16 offset=0 mode=0 readback=0 crc=c056ea28 reference=c056ea28
+VP9 CASE test=dct a=16 b=16 offset=0 mode=1 readback=1 crc=52e85d05 reference=c056ea28
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=32 b=8 offset=0 mode=0 readback=0 crc=15515a64 reference=15515a64
+VP9 CASE test=dct a=32 b=8 offset=0 mode=1 readback=1 crc=87320bed reference=15515a64
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=32 b=16 offset=0 mode=0 readback=0 crc=121145f8 reference=121145f8
+VP9 CASE test=dct a=32 b=16 offset=0 mode=1 readback=1 crc=b9921497 reference=121145f8
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=dct a=32 b=32 offset=0 mode=0 readback=0 crc=2f4d91b6 reference=2f4d91b6
+VP9 CASE test=dct a=32 b=32 offset=0 mode=1 readback=1 crc=62b14994 reference=2f4d91b6
+./main/pie_modes.cc:145: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=0 offset=0 mode=0 readback=0 crc=f2d20d08 reference=f2d20d08
+VP9 CASE test=hybrid a=4 b=0 offset=0 mode=1 readback=1 crc=af4ca102 reference=f2d20d08
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=0 offset=1 mode=0 readback=0 crc=5875f5a4 reference=5875f5a4
+VP9 CASE test=hybrid a=4 b=0 offset=1 mode=1 readback=1 crc=aec2fd5e reference=5875f5a4
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=1 offset=0 mode=0 readback=0 crc=5a6c4551 reference=5a6c4551
+VP9 CASE test=hybrid a=4 b=1 offset=0 mode=1 readback=1 crc=33ff4566 reference=5a6c4551
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=1 offset=1 mode=0 readback=0 crc=81e2f909 reference=81e2f909
+VP9 CASE test=hybrid a=4 b=1 offset=1 mode=1 readback=1 crc=1420309a reference=81e2f909
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=2 offset=0 mode=0 readback=0 crc=4634de2f reference=4634de2f
+VP9 CASE test=hybrid a=4 b=2 offset=0 mode=1 readback=1 crc=ff73a5b5 reference=4634de2f
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=2 offset=1 mode=0 readback=0 crc=b518e558 reference=b518e558
+VP9 CASE test=hybrid a=4 b=2 offset=1 mode=1 readback=1 crc=94b7762e reference=b518e558
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=3 offset=0 mode=0 readback=0 crc=4cf21a85 reference=4cf21a85
+VP9 CASE test=hybrid a=4 b=3 offset=0 mode=1 readback=1 crc=2c4d46a7 reference=4cf21a85
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=4 b=3 offset=1 mode=0 readback=0 crc=737268d6 reference=737268d6
+VP9 CASE test=hybrid a=4 b=3 offset=1 mode=1 readback=1 crc=7ca09f49 reference=737268d6
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=0 offset=0 mode=0 readback=0 crc=75c41f5c reference=75c41f5c
+VP9 CASE test=hybrid a=8 b=0 offset=0 mode=1 readback=1 crc=cec68b10 reference=75c41f5c
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=0 offset=1 mode=0 readback=0 crc=46c47335 reference=46c47335
+VP9 CASE test=hybrid a=8 b=0 offset=1 mode=1 readback=1 crc=4f173c80 reference=46c47335
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=1 offset=0 mode=0 readback=0 crc=32c0aa70 reference=32c0aa70
+VP9 CASE test=hybrid a=8 b=1 offset=0 mode=1 readback=1 crc=37a42bd5 reference=32c0aa70
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=1 offset=1 mode=0 readback=0 crc=f0be20db reference=f0be20db
+VP9 CASE test=hybrid a=8 b=1 offset=1 mode=1 readback=1 crc=9468961c reference=f0be20db
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=2 offset=0 mode=0 readback=0 crc=a8a40401 reference=a8a40401
+VP9 CASE test=hybrid a=8 b=2 offset=0 mode=1 readback=1 crc=744671a4 reference=a8a40401
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=2 offset=1 mode=0 readback=0 crc=2ba3e75a reference=2ba3e75a
+VP9 CASE test=hybrid a=8 b=2 offset=1 mode=1 readback=1 crc=1fdb8d74 reference=2ba3e75a
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=3 offset=0 mode=0 readback=0 crc=766d71ec reference=766d71ec
+VP9 CASE test=hybrid a=8 b=3 offset=0 mode=1 readback=1 crc=183df0df reference=766d71ec
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=8 b=3 offset=1 mode=0 readback=0 crc=5948cfb7 reference=5948cfb7
+VP9 CASE test=hybrid a=8 b=3 offset=1 mode=1 readback=1 crc=62cf1b20 reference=5948cfb7
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=0 offset=0 mode=0 readback=0 crc=c056ea28 reference=c056ea28
+VP9 CASE test=hybrid a=16 b=0 offset=0 mode=1 readback=1 crc=52e85d05 reference=c056ea28
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=0 offset=1 mode=0 readback=0 crc=04fe3688 reference=04fe3688
+VP9 CASE test=hybrid a=16 b=0 offset=1 mode=1 readback=1 crc=68c78044 reference=04fe3688
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=1 offset=0 mode=0 readback=0 crc=0bcb3ca8 reference=0bcb3ca8
+VP9 CASE test=hybrid a=16 b=1 offset=0 mode=1 readback=1 crc=b3df6983 reference=0bcb3ca8
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=1 offset=1 mode=0 readback=0 crc=f89b3a38 reference=f89b3a38
+VP9 CASE test=hybrid a=16 b=1 offset=1 mode=1 readback=1 crc=516b1e0f reference=f89b3a38
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=2 offset=0 mode=0 readback=0 crc=a39402b6 reference=a39402b6
+VP9 CASE test=hybrid a=16 b=2 offset=0 mode=1 readback=1 crc=fc17e7c7 reference=a39402b6
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=2 offset=1 mode=0 readback=0 crc=c07a7195 reference=c07a7195
+VP9 CASE test=hybrid a=16 b=2 offset=1 mode=1 readback=1 crc=461708ac reference=c07a7195
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=3 offset=0 mode=0 readback=0 crc=6648e92b reference=6648e92b
+VP9 CASE test=hybrid a=16 b=3 offset=0 mode=1 readback=1 crc=edc5e359 reference=6648e92b
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+VP9 CASE test=hybrid a=16 b=3 offset=1 mode=0 readback=0 crc=a6aa522d reference=a6aa522d
+VP9 CASE test=hybrid a=16 b=3 offset=1 mode=1 readback=1 crc=9518ca77 reference=a6aa522d
+./main/pie_modes.cc:175: Failure
+Expected equality of these values:
+[  FAILED  ] PieHardware.FullAndSparseInverseTransforms (935 ms)
+[==========] 4 tests from 1 test suite ran. (1083 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 3 tests, listed below:
+[  FAILED  ] PieHardware.ConvolutionRoundingModes
+[  FAILED  ] PieHardware.LoopFilterRoundingModes
+[  FAILED  ] PieHardware.FullAndSparseInverseTransforms
+VP9 PIE dispatches=8
+VP9 DSP FAIL passed=1 failed=3

@@ -1,0 +1,2 @@
+baseline_480x480_30_s1_b0 SHA 8bb8beedc7b2e6795cb5e199dc14da3ef1360c4cf33c5807e3c74a597d896048; 60 complete AUs; first_mb_in_slice [0]; one slice group; 60 I420 CRCs match
+baseline_480x480_30_s4_b0 SHA 697daf646de624cc6efdba9811f4e72542610b709401e29eb8ad32bb10d47646; 60 complete AUs; first_mb_in_slice [0, 240, 450, 690]; one slice group; 60 I420 CRCs match

@@ -1,0 +1,12 @@
+S3CODEC begin codec=vp9 sha=8feff25b044fc463a574dac0acfb9a7f17d73ea2c6e99fd2df73244780ad833b frames=32
+S3CODEC crc arm=0 checked=32 calls=204691 hits=0
+S3CODEC crc arm=1 checked=32 calls=204691 hits=6473
+S3CODEC time arm=0 frames=32 us=8744374
+S3CODEC time arm=1 frames=32 us=6425850
+S3CODEC time arm=1 frames=32 us=6420627
+S3CODEC time arm=0 frames=32 us=8743651
+S3CODEC time arm=1 frames=32 us=6422969
+S3CODEC time arm=0 frames=32 us=8744073
+S3CODEC time arm=0 frames=32 us=8745331
+S3CODEC time arm=1 frames=32 us=6417567
+S3CODEC PASS

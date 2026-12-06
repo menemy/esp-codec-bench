@@ -1,0 +1,23 @@
+# Boot 1
+H264BENCH,1,begin,board=mosaico,idf=7b9cc1ac,backend=mixed,clips=1
+S31CLOCK,cpu_hz=320000000,flash_mode_enum=0,ram_mhz_config=250,lcd_hz_requested=40000000,lcd_khz_measured=40000
+PAIR30_PATH,clip=high_480x480_30,pair=0,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=0,rgb_stage_us=0,decode_with_panel_us=0,copy_us=0,fill_us=430822,submit_us=170532,wait_us=978243
+PAIR30,clip=high_480x480_30,round=1,pair=0,frames=60,elapsed_us=5419893
+PAIR30_PATH,clip=high_480x480_30,pair=1,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=2,rgb_stage_us=856195,decode_with_panel_us=2695334,copy_us=0,fill_us=651596,submit_us=109695,wait_us=4022826
+PAIR30,clip=high_480x480_30,round=2,pair=1,frames=60,elapsed_us=6262698
+PAIR30_PATH,clip=high_480x480_30,pair=1,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=2,rgb_stage_us=1052726,decode_with_panel_us=2699069,copy_us=0,fill_us=651388,submit_us=218494,wait_us=3762140
+PAIR30,clip=high_480x480_30,round=3,pair=1,frames=60,elapsed_us=6264251
+PAIR30_PATH,clip=high_480x480_30,pair=0,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=0,rgb_stage_us=0,decode_with_panel_us=0,copy_us=0,fill_us=431598,submit_us=170480,wait_us=977505
+PAIR30,clip=high_480x480_30,round=4,pair=0,frames=60,elapsed_us=5419662
+PAIR30_PATH,clip=high_480x480_30,pair=0,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=0,rgb_stage_us=0,decode_with_panel_us=0,copy_us=0,fill_us=1265445,submit_us=171055,wait_us=163818
+H264RGBCRC,worker=0,frames=60,mismatches=0
+PAIR30_PATH,clip=high_480x480_30,pair=1,borrowed=60,row_pairs=14400,reuse_rows=14400
+H264LCDPATH,1,clip=high_480x480_30,frames=60,pieces=3600,slot=psram,window=frame,yuv=muse-pie,clock_khz=40000,rgb_slots=2,rgb_stage_us=3533694,decode_with_panel_us=2704002,copy_us=0,fill_us=650688,submit_us=544239,wait_us=1039338
+H264RGBCRC,worker=1,frames=60,mismatches=0
+H264BENCH,1,clip,board=mosaico,target=esp32s31,clip=high_480x480_30,sha256=53d2e2ff1cff5106b3ce1fb2811e07e0b77cde5b416fa1675281e7abd1cfa87b,backend=ffmpeg,version=9.1,tuning=malloc+O2+panel+pin1,status=ok,passes=8,expected=480,decoded=480,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=480,height=480,source=testsrc2,stage=panel30,input_fps=30,actual_bps=1788116,level_idc=30,phase=complete,crc_checked=60,crc_mismatches=0,shown_fps=9.579,panel_status=ok,shown=60,heap_largest_before=73728,heap_largest_low=31744,heap_largest_after=73728,psram_largest_before=16515072,psram_largest_low=13369344,psram_largest_after=16252928,fps=13.699,mean_ms=72.455,min_ms=0.192,median_ms=56.630,p95_ms=153.714,max_ms=160.655,cold_idr_ms=94.958,warm_idr_ms=94.818,cpu0_pct=90.121,cpu1_pct=91.861,heap_before=114026,heap_min_before=35204,heap_after=113814,heap_min_after=32016,psram_before=16767176,psram_min_before=16767176,psram_after=16758464,psram_min_after=12331148
+H264BENCH,1,summary,board=mosaico,clips=1,ok=1,unsupported=0,errors=0

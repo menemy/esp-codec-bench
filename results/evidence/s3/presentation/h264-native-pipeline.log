@@ -1,0 +1,69 @@
+# FFmpeg High boot 1
+HPIPE begin original=0d7e0b80a2c8fe56efa985a229e6d4866810977d01efb0449080106e4ff5cc07 full=35b331125999edc7e93abcd2795559ea6f5a7df327c9b86ae7a337358b92056c panel=466x466 decode_core=0 worker_core=1 buffers=2 qspi_mhz=40
+HPIPE pass range=original arm=0 check=1 ok=1 frames=30 shown=0 transfers=0 yuv=30 rgb=0 wall_us=3123651 decode_us=2587770 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=7502753 decode_us=2593758 csc_us=2947537 submit_us=189723 wait_us=695729 slot_us=0 first_us=319310 late15=30
+HPIPE pass range=original arm=2 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=5133834 decode_us=2594323 csc_us=577967 submit_us=189862 wait_us=695683 slot_us=0 first_us=240390 late15=30
+HPIPE pass range=original arm=3 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=3337493 decode_us=2755383 csc_us=715475 submit_us=229155 wait_us=13718 slot_us=306 first_us=224699 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610066 decode_us=2590868 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6452761 decode_us=2593683 csc_us=2949470 submit_us=189828 wait_us=695662 slot_us=0 first_us=284483 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4083974 decode_us=2594381 csc_us=579913 submit_us=189908 wait_us=695703 slot_us=0 first_us=205452 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809898 decode_us=2755827 csc_us=725940 submit_us=229850 wait_us=20687 slot_us=349 first_us=190395 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2810079 decode_us=2756023 csc_us=726030 submit_us=229877 wait_us=20558 slot_us=354 first_us=190403 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4083817 decode_us=2594310 csc_us=579954 submit_us=189802 wait_us=695690 slot_us=0 first_us=205422 late15=30
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6452837 decode_us=2593792 csc_us=2949475 submit_us=189812 wait_us=695700 slot_us=0 first_us=284470 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610097 decode_us=2590912 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=0 check=1 ok=1 frames=30 shown=0 transfers=0 yuv=30 rgb=0 wall_us=3121106 decode_us=2587933 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=1 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=7558288 decode_us=2593825 csc_us=3002923 submit_us=189837 wait_us=695704 slot_us=0 first_us=321249 late15=30
+HPIPE pass range=full arm=2 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=5121877 decode_us=2594354 csc_us=566035 submit_us=189826 wait_us=695675 slot_us=0 first_us=239965 late15=30
+HPIPE pass range=full arm=3 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=3337623 decode_us=2755878 csc_us=700246 submit_us=229218 wait_us=13805 slot_us=306 first_us=224369 late15=30
+HPIPE pass range=full arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610080 decode_us=2590890 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6508030 decode_us=2593723 csc_us=3004692 submit_us=189797 wait_us=695697 slot_us=0 first_us=286346 late15=30
+HPIPE pass range=full arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4071813 decode_us=2594381 csc_us=567833 submit_us=189854 wait_us=695703 slot_us=0 first_us=205022 late15=30
+HPIPE pass range=full arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809571 decode_us=2755470 csc_us=711304 submit_us=230120 wait_us=23280 slot_us=353 first_us=190178 late15=30
+HPIPE pass range=full arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809915 decode_us=2755860 csc_us=710941 submit_us=230121 wait_us=23605 slot_us=347 first_us=190260 late15=30
+HPIPE pass range=full arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4071904 decode_us=2594376 csc_us=567938 submit_us=189835 wait_us=695709 slot_us=0 first_us=205023 late15=30
+HPIPE pass range=full arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6508143 decode_us=2593732 csc_us=3004699 submit_us=189885 wait_us=695721 slot_us=0 first_us=286306 late15=30
+HPIPE pass range=full arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610138 decode_us=2590938 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE PASS
+# FFmpeg High boot 2
+HPIPE begin original=0d7e0b80a2c8fe56efa985a229e6d4866810977d01efb0449080106e4ff5cc07 full=35b331125999edc7e93abcd2795559ea6f5a7df327c9b86ae7a337358b92056c panel=466x466 decode_core=0 worker_core=1 buffers=2 qspi_mhz=40
+HPIPE pass range=original arm=0 check=1 ok=1 frames=30 shown=0 transfers=0 yuv=30 rgb=0 wall_us=3123651 decode_us=2587772 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=7502768 decode_us=2593757 csc_us=2947506 submit_us=189762 wait_us=695759 slot_us=0 first_us=319311 late15=30
+HPIPE pass range=original arm=2 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=5133814 decode_us=2594321 csc_us=577986 submit_us=189796 wait_us=695685 slot_us=0 first_us=240397 late15=30
+HPIPE pass range=original arm=3 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=3337486 decode_us=2755374 csc_us=715469 submit_us=229150 wait_us=13724 slot_us=308 first_us=224694 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610064 decode_us=2590866 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6452773 decode_us=2593684 csc_us=2949480 submit_us=189812 wait_us=695677 slot_us=0 first_us=284487 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4083853 decode_us=2594331 csc_us=579941 submit_us=189832 wait_us=695701 slot_us=0 first_us=205454 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809994 decode_us=2755927 csc_us=726313 submit_us=229911 wait_us=20416 slot_us=350 first_us=190556 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2810291 decode_us=2756219 csc_us=726188 submit_us=229956 wait_us=20324 slot_us=338 first_us=190427 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4083822 decode_us=2594373 csc_us=579940 submit_us=189746 wait_us=695698 slot_us=0 first_us=205452 late15=30
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6452820 decode_us=2593784 csc_us=2949382 submit_us=189862 wait_us=695725 slot_us=0 first_us=284471 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610170 decode_us=2590980 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=0 check=1 ok=1 frames=30 shown=0 transfers=0 yuv=30 rgb=0 wall_us=3121150 decode_us=2587959 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=1 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=7558281 decode_us=2593821 csc_us=3002977 submit_us=189798 wait_us=695690 slot_us=0 first_us=321242 late15=30
+HPIPE pass range=full arm=2 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=5121893 decode_us=2594363 csc_us=565987 submit_us=189849 wait_us=695714 slot_us=0 first_us=239973 late15=30
+HPIPE pass range=full arm=3 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=3337659 decode_us=2755911 csc_us=700287 submit_us=229220 wait_us=13810 slot_us=305 first_us=224329 late15=30
+HPIPE pass range=full arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610095 decode_us=2590895 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=full arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6508067 decode_us=2593719 csc_us=3004647 submit_us=189874 wait_us=695693 slot_us=0 first_us=286322 late15=30
+HPIPE pass range=full arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4071874 decode_us=2594376 csc_us=567966 submit_us=189804 wait_us=695660 slot_us=0 first_us=204991 late15=30
+HPIPE pass range=full arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809930 decode_us=2755819 csc_us=711480 submit_us=230070 wait_us=23377 slot_us=358 first_us=190153 late15=30
+HPIPE pass range=full arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2809955 decode_us=2755888 csc_us=711283 submit_us=230138 wait_us=23187 slot_us=347 first_us=190256 late15=30
+HPIPE pass range=full arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4071834 decode_us=2594358 csc_us=567899 submit_us=189846 wait_us=695681 slot_us=0 first_us=205007 late15=30
+HPIPE pass range=full arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=6508166 decode_us=2593856 csc_us=3004685 submit_us=189834 wait_us=695721 slot_us=0 first_us=286339 late15=30
+HPIPE pass range=full arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=2610131 decode_us=2590933 csc_us=0 submit_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE PASS
+# esp_h264 Baseline
+HPIPE begin original=c2a2b4ff4c075b2dc08ec5e41451a7383f055c966d17cfb5a914be7d58172a29 backend=esp_h264-sw panel=466x466 decode_core=0 worker_core=1 buffers=2 qspi_mhz=40
+HPIPE pass range=original arm=0 check=1 ok=1 frames=30 shown=0 transfers=0 yuv=30 rgb=0 wall_us=2239075 decode_us=1710672 csc_us=0 submit_us=0 copy_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=5346827 decode_us=1718118 csc_us=1675773 submit_us=217125 copy_us=0 wait_us=665631 slot_us=0 first_us=231928 late15=30
+HPIPE pass range=original arm=2 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=4245690 decode_us=1718235 csc_us=574675 submit_us=217009 copy_us=0 wait_us=665623 slot_us=0 first_us=195318 late15=30
+HPIPE pass range=original arm=3 check=1 ok=1 frames=30 shown=30 transfers=1770 yuv=30 rgb=30 wall_us=2843009 decode_us=1820958 csc_us=645761 submit_us=189145 copy_us=442944 wait_us=14686 slot_us=107 first_us=189998 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=1732049 decode_us=1715885 csc_us=0 submit_us=0 copy_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4298456 decode_us=1717589 csc_us=1679481 submit_us=216847 copy_us=0 wait_us=665635 slot_us=0 first_us=197374 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=3197666 decode_us=1717988 csc_us=578630 submit_us=216783 copy_us=0 wait_us=665678 slot_us=0 first_us=160431 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2334260 decode_us=1830035 csc_us=652418 submit_us=189114 copy_us=453366 wait_us=58795 slot_us=171 first_us=157058 late15=30
+HPIPE pass range=original arm=3 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=2334300 decode_us=1830128 csc_us=652579 submit_us=189078 copy_us=453375 wait_us=58501 slot_us=171 first_us=157028 late15=30
+HPIPE pass range=original arm=2 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=3197948 decode_us=1718152 csc_us=578634 submit_us=216939 copy_us=0 wait_us=665652 slot_us=0 first_us=160447 late15=30
+HPIPE pass range=original arm=1 check=0 ok=1 frames=30 shown=30 transfers=1770 yuv=0 rgb=0 wall_us=4298631 decode_us=1718016 csc_us=1679575 submit_us=216906 copy_us=0 wait_us=665612 slot_us=0 first_us=197129 late15=30
+HPIPE pass range=original arm=0 check=0 ok=1 frames=30 shown=0 transfers=0 yuv=0 rgb=0 wall_us=1731321 decode_us=1715161 csc_us=0 submit_us=0 copy_us=0 wait_us=0 slot_us=0 first_us=0 late15=0
+HPIPE PASS

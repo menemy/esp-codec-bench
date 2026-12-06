@@ -1,0 +1,33 @@
+arm,clip,decoder,presenter,rotation,width,height,crc_matches,crc_checked,shown_passes,drops,decode_fps,shown_fps,decode_and_dispatch_ms,pack_ms,csc_ms,scale_ms,lcd_fence_ms,presenter_core_mask,decoder_caller_core,csc_engine,scale_engine,lcd_engine
+PIE,bbb_480x320,kawakami,CPU,0,480,320,90,90,4,0,37.465,10.331,32.479,0.0,24.354,0.018,39.949,1,0,CPU,identity,SPI DMA and caller fence
+PIE,bbb_480x320,kawakami,PPA,0,480,320,90,90,4,0,37.465,12.353,32.471,5.271,3.237,0.027,39.947,1,0,PPA SRM,identity,SPI DMA and caller fence
+PIE,bbb_480x320,openh264,CPU,0,480,320,4,90,4,0,23.021,9.241,44.081,0.0,24.174,0.018,39.942,1,1,CPU,identity,SPI DMA and caller fence
+PIE,bbb_480x320,openh264,PPA,0,480,320,4,90,4,0,23.021,10.795,43.915,5.552,3.191,0.027,39.95,1,1,PPA SRM,identity,SPI DMA and caller fence
+PIE,bbb_332x720,kawakami,CPU,0,480,320,90,90,4,0,27.617,7.722,45.11,0.0,37.243,7.205,39.948,1,0,CPU,CPU nearest,SPI DMA and caller fence
+PIE,bbb_332x720,kawakami,PPA,0,480,320,90,90,4,0,27.617,9.059,45.11,8.137,4.845,12.339,39.957,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+PIE,bbb_332x720,kawakami,CPU,90,480,320,90,90,4,0,27.617,7.227,45.109,0.0,37.243,16.059,39.957,1,0,CPU,CPU nearest,SPI DMA and caller fence
+PIE,bbb_332x720,kawakami,PPA,90,480,320,90,90,4,0,27.617,9.099,45.112,8.137,4.845,11.862,39.947,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+PIE,bbb_332x720,openh264,CPU,0,480,320,4,90,4,0,15.582,6.63,65.324,0.0,38.358,7.199,39.942,1,1,CPU,CPU nearest,SPI DMA and caller fence
+PIE,bbb_332x720,openh264,PPA,0,480,320,4,90,4,0,15.582,7.632,65.246,8.663,4.803,12.355,39.96,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+PIE,bbb_332x720,openh264,CPU,90,480,320,4,90,4,0,15.582,6.269,65.19,0.0,38.357,16.022,39.95,1,1,CPU,CPU nearest,SPI DMA and caller fence
+PIE,bbb_332x720,openh264,PPA,90,480,320,4,90,4,0,15.582,7.666,65.147,8.663,4.803,11.873,39.954,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+PIE,captured_high,kawakami,CPU,0,480,320,40,90,4,0,37.956,8.59,34.526,0.0,34.165,7.769,39.96,1,0,CPU,CPU nearest,SPI DMA and caller fence
+PIE,captured_high,kawakami,PPA,0,480,320,40,90,4,0,37.956,10.231,34.52,7.934,4.396,10.936,39.956,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+PIE,captured_high,openh264,CPU,0,480,320,1,90,4,0,21.11,7.662,48.704,0.0,34.067,7.798,39.943,1,1,CPU,CPU nearest,SPI DMA and caller fence
+PIE,captured_high,openh264,PPA,0,480,320,1,90,4,0,21.11,8.937,48.386,8.237,4.376,10.947,39.948,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,bbb_480x320,kawakami,CPU,0,480,320,90,90,4,0,37.465,10.331,32.477,0.0,24.354,0.018,39.949,1,0,CPU,identity,SPI DMA and caller fence
+u8-clamp,bbb_480x320,kawakami,PPA,0,480,320,90,90,4,0,37.465,12.352,32.474,5.271,3.236,0.027,39.948,1,0,PPA SRM,identity,SPI DMA and caller fence
+u8-clamp,bbb_480x320,openh264,CPU,0,480,320,4,90,4,0,23.018,9.241,44.081,0.0,24.174,0.018,39.942,1,1,CPU,identity,SPI DMA and caller fence
+u8-clamp,bbb_480x320,openh264,PPA,0,480,320,4,90,4,0,23.018,10.795,43.916,5.552,3.191,0.027,39.95,1,1,PPA SRM,identity,SPI DMA and caller fence
+u8-clamp,bbb_332x720,kawakami,CPU,0,480,320,90,90,4,0,27.616,7.722,45.106,0.0,37.244,7.205,39.95,1,0,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,bbb_332x720,kawakami,PPA,0,480,320,90,90,4,0,27.616,9.059,45.113,8.137,4.846,12.34,39.956,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,bbb_332x720,kawakami,CPU,90,480,320,90,90,4,0,27.616,7.227,45.115,0.0,37.244,16.059,39.958,1,0,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,bbb_332x720,kawakami,PPA,90,480,320,90,90,4,0,27.616,9.099,45.112,8.137,4.845,11.862,39.948,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,bbb_332x720,openh264,CPU,0,480,320,4,90,4,0,15.584,6.633,65.269,0.0,38.357,7.199,39.942,1,1,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,bbb_332x720,openh264,PPA,0,480,320,4,90,4,0,15.584,7.63,65.274,8.664,4.803,12.355,39.96,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,bbb_332x720,openh264,CPU,90,480,320,4,90,4,0,15.584,6.268,65.217,0.0,38.357,16.022,39.95,1,1,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,bbb_332x720,openh264,PPA,90,480,320,4,90,4,0,15.584,7.666,65.146,8.663,4.803,11.873,39.954,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,captured_high,kawakami,CPU,0,480,320,40,90,4,0,37.96,8.59,34.526,0.0,34.165,7.769,39.959,1,0,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,captured_high,kawakami,PPA,0,480,320,40,90,4,0,37.96,10.23,34.527,7.934,4.396,10.936,39.956,1,0,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence
+u8-clamp,captured_high,openh264,CPU,0,480,320,1,90,4,0,21.108,7.662,48.707,0.0,34.067,7.798,39.943,1,1,CPU,CPU nearest,SPI DMA and caller fence
+u8-clamp,captured_high,openh264,PPA,0,480,320,1,90,4,0,21.108,8.944,48.301,8.237,4.376,10.947,39.948,1,1,PPA SRM,PPA SRM plus CPU exact fit,SPI DMA and caller fence

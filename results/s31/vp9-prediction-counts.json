@@ -1,0 +1,44 @@
+{
+  "repeat_288_result": "288 re-encode matches flashed IVF byte for byte",
+  "streams": [
+    {
+      "input_size": "288x288",
+      "ivf_sha256": "2b7f5e3dcfdf757ae575a01bc4abaa5b05f4d640b09767282cb85fdb379e853c",
+      "frames": 900,
+      "ordered_i420_crc": "e6a91d70",
+      "luma_prediction_calls": 365780,
+      "calls_by_block_size": {
+        "16x16": 103773,
+        "16x32": 18,
+        "32x32": 24092,
+        "64x64": 26,
+        "8x8": 237871
+      },
+      "calls_by_fractional_motion_axes": {
+        "both": 76171,
+        "horizontal": 32726,
+        "integer": 214518,
+        "vertical": 42365
+      }
+    },
+    {
+      "input_size": "384x216",
+      "ivf_sha256": "ef74db6b40a843c34b91293b3b6ffe555b35edcce0c6fdb7906c74ca2c1bc05c",
+      "frames": 900,
+      "ordered_i420_crc": "a8734b69",
+      "luma_prediction_calls": 181808,
+      "calls_by_block_size": {
+        "16x16": 74892,
+        "32x32": 25356,
+        "64x64": 4776,
+        "8x8": 76784
+      },
+      "calls_by_fractional_motion_axes": {
+        "both": 36706,
+        "horizontal": 14658,
+        "integer": 113471,
+        "vertical": 16973
+      }
+    }
+  ]
+}

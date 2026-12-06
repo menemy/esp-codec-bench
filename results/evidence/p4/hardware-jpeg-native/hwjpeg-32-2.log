@@ -1,0 +1,4 @@
+JPEG ELF b75fddaecfe180e516b580ad26589d1d2a66b1295c9022573bfc8d0b6a447e3a
+JPEG clip=bbb sha=5c603b890b62b3c277f73d5b3a687bf583921c449765fe88b31670d58f5429d9 ref=3f6851545782af234ba8c067106374f1dd8bc040e53713e479731bd3724875fc checked=16 peak=9 mae_milli=46 decoded=320 decode_us=353168 shown=64 shown_us=5598391 rect=0,0,480,320 stripe=32
+JPEG clip=rect sha=5f6e8a3d05212e6463fabb30af1b0484106cfac7ee1927ae3ee3f85ebcba6a87 ref=008430533e2eaeaa4ddeb5db52f578fc846c3b45aff83662a0d84742a09b86da checked=16 peak=9 mae_milli=4 decoded=320 decode_us=201382 shown=64 shown_us=5560737 rect=0,0,480,320 stripe=32
+JPEG result=pass

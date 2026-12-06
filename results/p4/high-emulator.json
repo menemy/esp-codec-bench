@@ -1,0 +1,23 @@
+{
+  "kind": "emulator",
+  "idf": "v6.1.1",
+  "supplied_elf_sha256": "7c52a663308cb6d7cb9ac29091e65e4eeb7ebd3f1fc2731c5863905540816e1f",
+  "rows": [
+    {
+      "clip": "high_480x320_15",
+      "sha256": "2a7d673ab696bc6d47161f74e0860d9e7b7062e8cac2c7ca1a7bace55804beb5",
+      "target": "esp32p4",
+      "backend": "kawakami-h264",
+      "version": "ff39716a38d238397ec997e4a3437f5976a9f10c",
+      "tuning": "pie+row-worker+sram240k+psram-dpb+O2",
+      "fps": "48.027",
+      "shown_fps": "NA",
+      "panel_status": "not_run",
+      "passes": "20",
+      "decoded": "600",
+      "shown": "0",
+      "crc_checked": "30",
+      "crc_mismatches": "0"
+    }
+  ]
+}

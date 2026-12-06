@@ -1,0 +1,19 @@
+run,boot,setting,clip,input_size,target_panel,backend,status,decode_fps,native_shown_fps,decoded,crc_checked,crc_mismatches,decode_mean_ms,fill_ms,lcd_submit_ms,lcd_wait_ms,failure,decoder_configuration
+93r,1,cache off,high_320x320_30,320x320,480x480,kawakami-h264,ok,18.743,11.730,480,60,0,53.060,13.983,2.916,9.625,,"scalar, one core"
+93r,1,cache off,high_480x480_30,480x480,480x480,kawakami-h264,ok,8.229,6.265,480,60,0,121.098,6.470,2.917,17.001,,"scalar, one core"
+93r,1,cache off,main_480x480_30,480x480,480x480,kawakami-h264,ok,14.083,9.167,480,60,0,70.644,5.696,2.912,17.767,,"scalar, one core"
+93r,1,cache off,main_320x320_30_s1_b0,320x320,480x480,kawakami-h264,ok,27.807,14.756,480,60,0,35.693,13.491,2.909,10.108,,"scalar, one core"
+93r,2,cache on,high_320x320_30,320x320,480x480,kawakami-h264,ok,19.373,11.960,480,60,0,51.324,14.022,2.955,9.585,,"scalar, one core"
+93r,2,cache on,high_480x480_30,480x480,480x480,kawakami-h264,ok,8.376,6.350,480,60,0,118.961,6.467,2.910,17.004,,"scalar, one core"
+93r,2,cache on,main_480x480_30,480x480,480x480,kawakami-h264,ok,14.831,9.476,480,60,0,67.058,5.695,2.897,17.765,,"scalar, one core"
+93r,2,cache on,main_320x320_30_s1_b0,320x320,480x480,kawakami-h264,ok,29.534,15.220,480,60,0,33.589,13.531,2.941,10.065,,"scalar, one core"
+93r,3,cache on,high_320x320_30,320x320,480x480,kawakami-h264,ok,19.373,11.958,480,60,0,51.324,14.023,2.961,9.588,,"scalar, one core"
+93r,3,cache on,high_480x480_30,480x480,480x480,kawakami-h264,ok,8.377,6.349,480,60,0,118.950,6.466,2.916,17.004,,"scalar, one core"
+93r,3,cache on,main_480x480_30,480x480,480x480,kawakami-h264,ok,14.831,9.475,480,60,0,67.056,5.696,2.902,17.768,,"scalar, one core"
+93r,3,cache on,main_320x320_30_s1_b0,320x320,480x480,kawakami-h264,ok,29.534,15.220,480,60,0,33.589,13.531,2.946,10.064,,"scalar, one core"
+93r,4,cache off,high_320x320_30,320x320,480x480,kawakami-h264,ok,18.742,11.734,480,60,0,53.060,13.982,2.916,9.623,,"scalar, one core"
+93r,4,cache off,high_480x480_30,480x480,480x480,kawakami-h264,ok,8.230,6.265,480,60,0,121.084,6.468,2.917,17.003,,"scalar, one core"
+93r,4,cache off,main_480x480_30,480x480,480x480,kawakami-h264,ok,14.082,9.167,480,60,0,70.647,5.696,2.911,17.764,,"scalar, one core"
+93r,4,cache off,main_320x320_30_s1_b0,320x320,480x480,kawakami-h264,ok,27.804,14.756,480,60,0,35.697,13.491,2.908,10.107,,"scalar, one core"
+94r,1,slice comparison,baseline_480x480_30_s1_b0,480x480,480x480,esp_h264-sw,ok,40.986,19.515,480,60,0,24.191,5.609,2.897,17.984,,
+94r,1,slice comparison,baseline_480x480_30_s4_b0,480x480,480x480,esp_h264-sw,decode_failed,,,0,0,0,,,,,cold decode: macroblock error 220 and slice data error,

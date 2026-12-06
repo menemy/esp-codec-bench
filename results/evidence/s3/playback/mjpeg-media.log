@@ -1,0 +1,4 @@
+Q60: mean=20114.9 p95=24772 max=25355 bytes/frame video=18103388 bytes, video_Mbit_s=2.414, peak_1s_Mbit_s=2.982, packed_bytes=20030620, luma_PSNR=41.22dB
+Q75: mean=25814.7 p95=31736 max=32481 bytes/frame video=23233240 bytes, video_Mbit_s=3.098, peak_1s_Mbit_s=3.822, packed_bytes=25160472, luma_PSNR=43.20dB
+Q85: mean=34190.7 p95=41661 max=42711 bytes/frame video=30771642 bytes, video_Mbit_s=4.103, peak_1s_Mbit_s=5.022, packed_bytes=32698874, luma_PSNR=45.31dB
+selected=Q75, frames=900, coded=466x466, data_partition_limit=25165824, fits=True, benchmark_records=65

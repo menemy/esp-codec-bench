@@ -1,0 +1,33 @@
+{
+  "kind": "board",
+  "idf": "v6.1.1",
+  "supplied_elf_sha256": "2463927a35da98b47577e230398e2ba0aafbbc8d5e819a16cd2036ed8686168d",
+  "running_elf_sha256": "2463927a35da98b47577e230398e2ba0aafbbc8d5e819a16cd2036ed8686168d",
+  "rows": [
+    {
+      "clip": "high_320x480_15",
+      "sha256": "9355e39b8887259f512183d57dca5fb712d1499ac744aa2e1bf53600385de266",
+      "target": "esp32p4",
+      "backend": "kawakami-h264",
+      "version": "ff39716a38d238397ec997e4a3437f5976a9f10c",
+      "tuning": "pie+row-worker+sram240k+psram-dpb+O2+panel",
+      "fps": "40.205",
+      "shown_fps": "8.228",
+      "panel_status": "ok",
+      "passes": "20",
+      "decoded": "600",
+      "shown": "30",
+      "crc_checked": "30",
+      "crc_mismatches": "0",
+      "shown_pacing": "source",
+      "panel_w": 320,
+      "panel_h": 480,
+      "draw_x": 0,
+      "draw_y": 0,
+      "draw_w": 320,
+      "draw_h": 480,
+      "native_shown_fps": "8.228"
+    }
+  ],
+  "raw_boot_offset": 0
+}

@@ -1,0 +1,34 @@
+{
+  "elf_sha256": "f0c9024a3ffc7b34a26d184881c5a74ab8b3e7688ea3d17202d950e70f4cfc48",
+  "cabac_iram_functions": {
+    "decode_cabac_residual_nondc_internal": 1406,
+    "p4_get_cabac": 146,
+    "p4_linear_significance": 450,
+    "get_cabac_noinline": 142,
+    "decode_cabac_mb_mvd": 478,
+    "ff_h264_decode_mb_cabac": 15170
+  },
+  "archives_diram": {
+    "libavcodec.a": 18876,
+    "libavutil.a": 123,
+    "libbench_ffmpeg.a": 0
+  },
+  "adapter_internal": 0,
+  "permanent_internal": 18999,
+  "table_bytes": 111264,
+  "table_output": ".ext_ram.bss",
+  "tables": {
+    "run7_vlc_table": 37840,
+    "run_vlc": 28,
+    "chroma422_dc_total_zeros_vlc": 32,
+    "chroma_dc_total_zeros_vlc": 16,
+    "total_zeros_vlc": 64,
+    "chroma422_dc_coeff_token_vlc_table": 32768,
+    "chroma_dc_coeff_token_vlc_table": 1024,
+    "coeff_token_vlc": 68,
+    "cavlc_level_tab": 3584,
+    "av_crc_table": 32768,
+    "ff_log_prev": 1024,
+    "ff_seed_buffer": 2048
+  }
+}

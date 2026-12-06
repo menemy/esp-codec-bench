@@ -1,0 +1,40 @@
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+H264LCD,1,ready
+S3CLOCK begin run=1 requested_mhz=240 cpu_hz=240000000 psram_mhz=80
+H264BENCH,1,begin,board=triviapod,idf=v6.1.1,backend=ffmpeg,clips=1
+H264LCD,1,run=1,total=4
+H264BENCH,1,clip,board=triviapod,target=esp32s3,clip=high_320x192_15,sha256=235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,backend=ffmpeg,version=9.1,tuning=malloc+small-Os+pin0,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=320,height=192,source=testsrc2,stage=common,input_fps=15,actual_bps=427972,level_idc=13,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=114688,heap_largest_low=7680,heap_largest_after=114688,psram_largest_before=8257536,psram_largest_low=7340032,psram_largest_after=8257536,fps=29.990,mean_ms=32.810,min_ms=28.196,median_ms=30.848,p95_ms=55.764,max_ms=61.753,cold_idr_ms=61.757,warm_idr_ms=61.693,cpu0_pct=99.999,cpu1_pct=0.000,heap_before=169039,heap_min_before=137008,heap_after=169039,heap_min_after=10788,psram_before=8386192,psram_min_before=8385780,psram_after=8386192,psram_min_after=7424672
+H264LCD,1,run=1,total=4,draw=ok
+H264BENCH,1,summary,board=triviapod,clips=1,ok=1,unsupported=0,errors=0
+S3CLOCK end run=1 cpu_hz=240000000
+S3CLOCK begin run=2 requested_mhz=160 cpu_hz=160000000 psram_mhz=80
+H264BENCH,1,begin,board=triviapod,idf=v6.1.1,backend=ffmpeg,clips=1
+H264LCD,1,run=2,total=4
+H264BENCH,1,clip,board=triviapod,target=esp32s3,clip=high_320x192_15,sha256=235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,backend=ffmpeg,version=9.1,tuning=malloc+small-Os+pin0,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=320,height=192,source=testsrc2,stage=common,input_fps=15,actual_bps=427972,level_idc=13,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=114688,heap_largest_low=7680,heap_largest_after=114688,psram_largest_before=8257536,psram_largest_low=7340032,psram_largest_after=8257536,fps=21.582,mean_ms=45.756,min_ms=39.270,median_ms=43.081,p95_ms=78.446,max_ms=82.862,cold_idr_ms=82.884,warm_idr_ms=82.806,cpu0_pct=99.999,cpu1_pct=0.000,heap_before=169039,heap_min_before=10788,heap_after=169039,heap_min_after=10788,psram_before=8386192,psram_min_before=7424672,psram_after=8386192,psram_min_after=7424672
+H264LCD,1,run=2,total=4,draw=ok
+H264BENCH,1,summary,board=triviapod,clips=1,ok=1,unsupported=0,errors=0
+S3CLOCK end run=2 cpu_hz=160000000
+S3CLOCK begin run=3 requested_mhz=80 cpu_hz=80000000 psram_mhz=80
+H264BENCH,1,begin,board=triviapod,idf=v6.1.1,backend=ffmpeg,clips=1
+H264LCD,1,run=3,total=4
+H264BENCH,1,clip,board=triviapod,target=esp32s3,clip=high_320x192_15,sha256=235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,backend=ffmpeg,version=9.1,tuning=malloc+small-Os+pin0,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=320,height=192,source=testsrc2,stage=common,input_fps=15,actual_bps=427972,level_idc=13,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=114688,heap_largest_low=7680,heap_largest_after=114688,psram_largest_before=8257536,psram_largest_low=7340032,psram_largest_after=8257536,fps=11.684,mean_ms=84.876,min_ms=72.752,median_ms=80.391,p95_ms=145.475,max_ms=146.311,cold_idr_ms=145.544,warm_idr_ms=145.457,cpu0_pct=99.999,cpu1_pct=0.000,heap_before=169039,heap_min_before=10788,heap_after=169039,heap_min_after=10788,psram_before=8386192,psram_min_before=7424672,psram_after=8386192,psram_min_after=7424672
+H264LCD,1,run=3,total=4,draw=ok
+H264BENCH,1,summary,board=triviapod,clips=1,ok=1,unsupported=0,errors=0
+S3CLOCK end run=3 cpu_hz=80000000
+S3CLOCK begin run=4 requested_mhz=240 cpu_hz=240000000 psram_mhz=80
+H264BENCH,1,begin,board=triviapod,idf=v6.1.1,backend=ffmpeg,clips=1
+H264LCD,1,run=4,total=4
+H264BENCH,1,clip,board=triviapod,target=esp32s3,clip=high_320x192_15,sha256=235c891fef850b47e3f773560e2b0eb64b05046033ca981bf1385782baa97d94,backend=ffmpeg,version=9.1,tuning=malloc+small-Os+pin0,status=ok,passes=20,expected=600,decoded=600,dropped=0,failed=0,unattempted=0,variant=experiment,profile=high,width=320,height=192,source=testsrc2,stage=common,input_fps=15,actual_bps=427972,level_idc=13,phase=complete,crc_checked=30,crc_mismatches=0,shown_fps=NA,panel_status=not_run,shown=0,heap_largest_before=114688,heap_largest_low=7680,heap_largest_after=114688,psram_largest_before=8257536,psram_largest_low=7340032,psram_largest_after=8257536,fps=29.989,mean_ms=32.811,min_ms=28.194,median_ms=30.846,p95_ms=55.766,max_ms=61.734,cold_idr_ms=61.751,warm_idr_ms=61.670,cpu0_pct=99.999,cpu1_pct=0.000,heap_before=169039,heap_min_before=10788,heap_after=169039,heap_min_after=10788,psram_before=8386192,psram_min_before=7424672,psram_after=8386192,psram_min_after=7424672
+H264LCD,1,run=4,total=4,draw=ok
+H264BENCH,1,summary,board=triviapod,clips=1,ok=1,unsupported=0,errors=0
+S3CLOCK end run=4 cpu_hz=240000000
